@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02 00:38 UTC",
-  "count": 205,
+  "generated": "2026-12-03 05:49 UTC",
+  "count": 219,
   "summary": {
-    "scanned": 214,
-    "eligible": 103,
-    "review": 62,
-    "blocked": 49
+    "scanned": 221,
+    "eligible": 110,
+    "review": 69,
+    "blocked": 42
   },
   "jobs": [
     {
@@ -262,6 +262,22 @@
       ]
     },
     {
+      "title": "Engineering Manager - Platform",
+      "company": "Vonage",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/165511-engineering-manager-platform-2",
+      "source": "Jobicy",
+      "description": "Join Vonage and help us innovate cloud communications for businesses worldwide! Vonage Communications APIs: As an emerging leader in the $10B+ communications API market, we empower global brands to connect better with their customers, employees, and partners through transformative communications experiences. For example, Vonage API solutions empower organizations to build their custom omnichannel communications structure.&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "eligible",
+      "fit": 66,
+      "reasons": [
+        "remote — anywhere / global"
+      ]
+    },
+    {
       "title": "Senior DevOps Engineer (DHDP)",
       "company": "EPAM Systems",
       "location": "Anywhere in the World",
@@ -316,6 +332,21 @@
       "fit": 62,
       "reasons": [
         "remote — anywhere / global"
+      ]
+    },
+    {
+      "title": "Senior Engineering Manager, Site Reliability",
+      "company": "Upstart",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-site-reliability",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using mo",
+      "tags": [],
+      "verdict": "eligible",
+      "fit": 60,
+      "reasons": [
+        "remote — anywhere / global",
+        "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
     {
@@ -406,6 +437,35 @@
       "reasons": [
         "remote — anywhere / global",
         "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "EMEA Partner & Alliances Lead",
+      "company": "LaunchDarkly",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-emea-partner-alliances-lead",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - EMEA About the Job: We're looking for an experienced partner leader to own and build LaunchDarkly's partner and alliances business across Europe, the Middle East, and Africa. Based in or near London, you'll develop and execute the regional strategy that turns our partner ecosystem into a meaningful driver of revenue and market expansion. Our priorities are clear: system integrators and global SIs first, then hyperscalers (starting with AWS), with technology partners added where they accelerate customer outcomes. This role starts as a senior individual contributor. As the",
+      "tags": [],
+      "verdict": "eligible",
+      "fit": 58,
+      "reasons": [
+        "explicitly open to Africa/Nigeria",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Enterprise Sales Engineer - SLED",
+      "company": "Datadog",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-sled",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling demos, and guide customers through the journey from discovery to successful adoption. You'll act as a trusted advisor, bridging business goals with technical solutions, and play a key role in winning new business and expanding existing ",
+      "tags": [],
+      "verdict": "eligible",
+      "fit": 54,
+      "reasons": [
+        "remote — anywhere / global"
       ]
     },
     {
@@ -593,6 +653,48 @@
         "insurance",
         "g suite"
       ],
+      "verdict": "eligible",
+      "fit": 50,
+      "reasons": [
+        "remote — anywhere / global"
+      ]
+    },
+    {
+      "title": "AI Security Engineer",
+      "company": "Veracode",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Burlington, MA OR US Remote Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market? Look no further than Veracode!&nbsp; Veracode is a global leader in Application Risk Management for the AI era. Powered by trillions of lines of code scans and a proprietary AI-generated remediation engine, the Veracode platform is trusted by organizations worldwide to build and maintain secure software from code creation to cloud deployment. Learn more at www.veracode.com , on the Veracode blog , and on LinkedIn and Twitter .&nbsp",
+      "tags": [],
+      "verdict": "eligible",
+      "fit": 50,
+      "reasons": [
+        "remote — anywhere / global"
+      ]
+    },
+    {
+      "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
+      "company": "Smartsheet",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: -REMOTE, BULGARIA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day. As a global leader in Collaborative Work Management and with a market cap of $10bn we've experienced incredible g",
+      "tags": [],
+      "verdict": "eligible",
+      "fit": 50,
+      "reasons": [
+        "remote — anywhere / global"
+      ]
+    },
+    {
+      "title": "Channel Account Manager, Canada",
+      "company": "Keeper Security",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-channel-account-manager-canada",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote, Canada Description Keeper is hiring a driven Channel Account Manager, Canada, to join the Keeper Channel Sales team. This is a remote position for candidates who reside in Ontario or British Columbia. The position will be employed through our Employer of Record (EOR) partner, Globalization Partners, and the successful candidate will work full-time with Keeper through this arrangement.&nbsp; Keeper’s cybersecurity software is trusted by millions of users and thousands of organizations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join on",
+      "tags": [],
       "verdict": "eligible",
       "fit": 50,
       "reasons": [
@@ -1090,20 +1192,6 @@
       ]
     },
     {
-      "title": "Salesforce Business Systems Administrator",
-      "company": "Salesloft",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/salesloft-salesforce-business-systems-administrator",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States, Remote ROLE: Business Systems Administrator Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY:&nbsp; Salesloft is building the next era of enterprise revenue — one where teams make confident decisions powered by AI and real signals. By combining our scale, insights, and AI innovation, we're building the industry's first Predictive Revenue System, enabling humans and AI to work together to make smarter decisions and drive consistent growth. With thousands of customers using ",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
       "title": "MSP Mac Help Desk Guru (work from home)",
       "company": "Ignition, Inc.",
       "location": "Anywhere in the World",
@@ -1188,6 +1276,38 @@
       "tags": [],
       "verdict": "eligible",
       "fit": 48,
+      "reasons": [
+        "remote — anywhere / global",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "EMEA Partner & Alliances Lead",
+      "company": "LaunchDarkly",
+      "location": "EMEA",
+      "url": "https://jobicy.com/jobs/165367-emea-partner-alliances-lead",
+      "source": "Jobicy",
+      "description": "About the Job: We're looking for an experienced partner leader to own and build LaunchDarkly's partner and alliances business across Europe, the Middle East, and Africa. Based in or near London, you'll develop and execute the regional strategy that turns our partner ecosystem into a meaningful driver of revenue and market expansion. Our priorities are&hellip;",
+      "tags": [
+        "business development"
+      ],
+      "verdict": "eligible",
+      "fit": 46,
+      "reasons": [
+        "explicitly open to Africa/Nigeria",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Detection and Response Engineer",
+      "company": "Mercury",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-detection-and-response-engineer",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States About the Role Mercury's Detection and Response team writes detections, triages alerts, responds to incidents, hunts for threats, and protects the Mercury brand. As a Senior Detection and Response Engineer you'll own that work from start to finish on a small, fast-moving team. You'll lead incidents, run detection projects from scoping to rollout, and set the quality bar for the engineers working with you. At this level you take an open-ended problem, break it into workstreams, write the ticket",
+      "tags": [],
+      "verdict": "eligible",
+      "fit": 44,
       "reasons": [
         "remote — anywhere / global",
         "senior title — a stretch at ~4 yrs, but go for it"
@@ -1419,21 +1539,6 @@
       ]
     },
     {
-      "title": "Senior Salesforce Business Systems Administrator",
-      "company": "Salesloft",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/salesloft-senior-salesforce-business-systems-administrator",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States, Remote Job Title: Senior Business Systems Administrator Location: United States, Remote This job is eligible for remote work anywhere in the United States ABOUT THE COMPANY: Salesloft is building the next era of enterprise revenue — one where teams make confident decisions powered by AI and real signals. By combining our scale, insights, and AI innovation, we're building the industry's first Predictive Revenue System, enabling humans and AI to work together to make smarter decisions and drive consistent growth. With thousands of customers using our platforms every ",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 44,
-      "reasons": [
-        "remote — anywhere / global",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
       "title": "Senior QA Automation Developer (Platform)",
       "company": "Upgrade",
       "location": "Anywhere in the World",
@@ -1602,14 +1707,14 @@
       ]
     },
     {
-      "title": "Enterprise Sales Engineer - Germany",
-      "company": "Datadog",
+      "title": "Account Executive, Sales Specialist (Cloud) - DACH",
+      "company": "Rubrik Job Board",
       "location": "Europe",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184",
+      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-sales-specialist-cloud-dach-rubrik-job-board-1138389",
       "source": "RemoteOK",
-      "description": "As an Enterprise Sales Engineer, you will provide technical expertise through sales presentations, product demonstrations, and supporting technical evaluations (POVs). Sales Engineers help qualify and close opportunities with customers and partners and have a voice with the product team to help prioritize features based on input from customers, competitors, and partners. What Youâll Do: Partner with the Sales team to articulate the overall Datadog value proposition, vision and strategy to customers Own technical engagement with customers during the trial phase. Communicate Datadogâs value ",
+      "description": "Â About the Team &amp; Role Rubrik's Product Line Sales organisation drives focused growth across Rubrik's specialised workloads. The Cloud Product Line Sales team owns the cloud data protection and cyber recovery business across AWS, Azure, Google Cloud and OCI, including cloud-native workloads, DevOps platforms, cloud object storage and Rubrik Cloud Vault. The team partners closely with core Account Executives, Sales Engineers, Customer Success, channel partners and cloud alliances to bring deep product and technical expertise into every cloud opportunity, from first conversation through tec",
       "tags": [
-        "devops"
+        "sales"
       ],
       "verdict": "review",
       "fit": 56,
@@ -1632,10 +1737,10 @@
       ]
     },
     {
-      "title": "Developer Advocate - Service Management",
+      "title": "Developer Advocate - Service Management EMEA",
       "company": "Datadog",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/151723-developer-advocate-service-management",
+      "location": "France, Netherlands, Spain",
+      "url": "https://jobicy.com/jobs/154340-developer-advocate-service-management-emea",
       "source": "Jobicy",
       "description": "We are a team of engineers that translate our real-world experience to help our user communities solve problems. With a focus on service management, helping teams respond to incidents, run on-call, and automate their operations, you will work with practitioners and leaders across the industry and broaden your impact to the SRE, Engineer, DevOps, and&hellip;",
       "tags": [
@@ -1644,7 +1749,7 @@
       "verdict": "review",
       "fit": 56,
       "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+        "France-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -1706,6 +1811,38 @@
       ]
     },
     {
+      "title": "Software Engineer in Hardware Infrastructure",
+      "company": "Nebius",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/165361-software-engineer-in-hardware-infrastructure-2",
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Europe-tagged — verify it's open to Africa first"
+      ]
+    },
+    {
+      "title": "Platform Software Engineer",
+      "company": "BlackCloak",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/165350-platform-software-engineer",
+      "source": "Jobicy",
+      "description": "BlackCloak’s mission is to protect corporate executives and high-profile individuals in their personal lives, mitigating risks to their families, companies, reputation, and finances. We defend our clients’ digital lives from hackers, privacy leaks, and identity theft. If you are passionate about helping to protect others, then keep reading - this may be your next great&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
       "title": "Site Reliability Engineer",
       "company": "MaintainX",
       "location": "Canada",
@@ -1719,86 +1856,6 @@
       "fit": 52,
       "reasons": [
         "Canada-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "ML Ops Infrastructure Engineer",
-      "company": "Deepgram",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/157868-ml-ops-infrastructure-engineer",
-      "source": "Jobicy",
-      "description": "Company Overview Deepgram is the leading platform underpinning the emerging trillion-dollar Voice AI economy, providing real-time APIs for speech-to-text (STT), text-to-speech (TTS), and building production-grade voice agents at scale. More than 200,000 developers and 1,300+ organizations build voice offerings that are ‘Powered by Deepgram’, including Twilio, Cloudflare, Sierra, Decagon, Vapi, Daily, Cresta, Granola, and Jack&hellip;",
-      "tags": [
-        "devops & infrastructure"
-      ],
-      "verdict": "review",
-      "fit": 52,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "NOC Engineer",
-      "company": "Consensys",
-      "location": "EMEA",
-      "url": "https://jobicy.com/jobs/164673-noc-engineer",
-      "source": "Jobicy",
-      "description": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with&hellip;",
-      "tags": [
-        "devops & infrastructure"
-      ],
-      "verdict": "review",
-      "fit": 52,
-      "reasons": [
-        "EMEA-tagged — verify it's open to Africa first"
-      ]
-    },
-    {
-      "title": "Infrastructure Engineer/SRE",
-      "company": "Cresta",
-      "location": "Canada",
-      "url": "https://jobicy.com/jobs/157619-infrastructure-engineer-sre",
-      "source": "Jobicy",
-      "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
-      "tags": [
-        "devops & infrastructure"
-      ],
-      "verdict": "review",
-      "fit": 52,
-      "reasons": [
-        "Canada-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Software Engineer",
-      "company": "Quest Analytics",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/164587-software-engineer-17",
-      "source": "Jobicy",
-      "description": "At Quest Analytics®, we build technology that helps health plans navigate some of the most complex challenges in healthcare. We’re searching for a Software Engineer to help us build and scale our platform. You’ll own the features you build, from first requirements conversation through deployment, working alongside product managers, designers, architects, and DevOps engineers. Your&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 52,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "DevOps - Remote (Only Mexico)",
-      "company": "Orion Innovation",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/164497-devops-remote-only-mexico-2",
-      "source": "Jobicy",
-      "description": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional services, telecommunications and&hellip;",
-      "tags": [
-        "devops & infrastructure"
-      ],
-      "verdict": "review",
-      "fit": 52,
-      "reasons": [
-        "Mexico-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -1945,22 +2002,6 @@
       ]
     },
     {
-      "title": "Business Development Representative",
-      "company": "GitLab",
-      "location": "EMEA, Germany, Ireland, Netherlands, UK",
-      "url": "https://jobicy.com/jobs/151818-business-development-representative-10",
-      "source": "Jobicy",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
-      "tags": [
-        "business development"
-      ],
-      "verdict": "review",
-      "fit": 48,
-      "reasons": [
-        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
       "title": "Senior Software Engineer, Cloud Networking",
       "company": "Vultr",
       "location": "US Only",
@@ -2023,6 +2064,40 @@
       ]
     },
     {
+      "title": "Senior Site Reliability Engineer",
+      "company": "Lightspeed Commerce",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/165461-senior-site-reliability-engineer-9",
+      "source": "Jobicy",
+      "description": "Hi there! Thanks for stopping by Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place! We are looking for a Senior Site Reliability Engineer to join our SRE team within the Lightspeed Services organization which consists of a common set of&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Canada-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Sr. Site Reliability Engineer",
+      "company": "CentralReach",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/154372-sr-site-reliability-engineer",
+      "source": "Jobicy",
+      "description": "CentralReach is a leading provider of autism and IDD care software for Applied Behavior Analysis (ABA), multidisciplinary therapy, and special education. Trusted by more than 200,000 users, we enable therapy providers, educators, and employers to scale the way they deliver ABA and related therapies with innovative technology, market-leading industry expertise, and world-class customer satisfaction. The&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
       "title": "Senior Software Engineer | Cloud",
       "company": "ExtraHop",
       "location": "USA",
@@ -2058,18 +2133,38 @@
     },
     {
       "title": "Senior DevOps Engineer",
-      "company": "Bloomreach",
-      "location": "Slovakia",
-      "url": "https://jobicy.com/jobs/157779-senior-devops-engineer-12",
-      "source": "Jobicy",
-      "description": "Bloomreach is building the world’s premier agentic platform for personalization.We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making product discovery more intuitive and conversational for customers, and more profitable for businesses. We’re making conversational shopping a reality, connecting every&hellip;",
+      "company": "Nerdio",
+      "location": "United States",
+      "url": "https://himalayas.app/companies/nerdio/jobs/senior-devops-engineer?utm_source=api",
+      "source": "Himalayas",
+      "description": "About Nerdio At Nerdio , our mission is to simplify the lives of IT professionals and maximize their Microsoft cloud and end user computing investments. We support organizations of all sizes looking to deploy, manage, and cost-optimize native Microsoft technologies. We partner with Enterprises and Managed Service Providers all over the world to add value on top of their existing native Microsoft investments like Azure Virtual Desktop (AVD), Windows 365, and Microsoft Intune. Created in 2016, Nerdio has always taken a market-leading and collaborative approach to cloud deployment and management.",
       "tags": [
-        "devops & infrastructure"
+        "devops-engineer",
+        "cloud-infrastructure-engineer",
+        "azure-engineer",
+        "platform-engineer"
       ],
       "verdict": "review",
       "fit": 46,
       "reasons": [
-        "location unconfirmed — verify it's open to Africa",
+        "United states-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Engagement Manager, PS Sales - DACH",
+      "company": "GitLab",
+      "location": "Austria, Germany",
+      "url": "https://jobicy.com/jobs/158356-senior-engagement-manager-ps-sales-dach",
+      "source": "Jobicy",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 42,
+      "reasons": [
+        "Germany-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2105,22 +2200,6 @@
       "reasons": [
         "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Talent Sourcer",
-      "company": "Caylent",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/164563-talent-sourcer",
-      "source": "Jobicy",
-      "description": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology, build intelligent products, and&hellip;",
-      "tags": [
-        "hr & recruiting"
-      ],
-      "verdict": "review",
-      "fit": 40,
-      "reasons": [
-        "Mexico-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -2366,6 +2445,134 @@
       ]
     },
     {
+      "title": "1207 - QA Automation",
+      "company": "GoFasti",
+      "location": "LATAM",
+      "url": "https://jobicy.com/jobs/165497-1207-qa-automation",
+      "source": "Jobicy",
+      "description": "We Make Remote Work Remarkable • TopTalent from LatAm Hello! We are GoFasti, a Talent-as-a-Service. GoFasti bridges the gap between world-class developers and designers from LatAm and first-class companies around the globe. We need an English-fluent QA Automation, based in Latin America, available to work remotely. We are looking for someone with exceptional communication and&hellip;",
+      "tags": [
+        "qa & testing"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Latam-tagged — verify it's open to Africa first"
+      ]
+    },
+    {
+      "title": "Enterprise Account Executive - (Mid-Atlantic)",
+      "company": "Sonatype",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/165471-enterprise-account-executive-mid-atlantic-2",
+      "source": "Jobicy",
+      "description": "Sonatype is the company helping enterprises build with confidence in the AI era. Trusted by thousands of enterprises and millions of developers, Sonatype gives organizations the intelligence and automated governance to manage the open source, AI-generated, and third-party components that power modern software. As the steward of Maven Central and the company behind Nexus Repository,&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Account Executive, Commercial, North America",
+      "company": "Sonatype",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/165465-account-executive-commercial-north-america",
+      "source": "Jobicy",
+      "description": "Sonatype is the company helping enterprises build with confidence in the AI era. Trusted by thousands of enterprises and millions of developers, Sonatype gives organizations the intelligence and automated governance to manage the open source, AI-generated, and third-party components that power modern software. As the steward of Maven Central and the company behind Nexus Repository,&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": ".NET Devs Services - Remote (Only Mexico)",
+      "company": "Orion Innovation",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/165373-net-devs-services-remote-only-mexico",
+      "source": "Jobicy",
+      "description": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional services, telecommunications and&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Mexico-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Project Manager",
+      "company": "Verra Mobility",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/158380-project-manager-8",
+      "source": "Jobicy",
+      "description": "Who we are… Verra Mobility is a global leader in smart mobility. We develop technology-enabled solutions that help the world move safely and easily. We are fostering the development of safe cities, working with police departments and municipalities to install over 4,000 red-light, speed, and school bus stop arm safety cameras across North America. We&hellip;",
+      "tags": [
+        "project & program management"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Strategic Account Executive, EMEA (100% hunting role)",
+      "company": "Sonatype",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/158340-strategic-account-executive-emea-100-hunting-role",
+      "source": "Jobicy",
+      "description": "Sonatype is the software supply chain security company. Sonatype is accelerating the future of agentic software development. As developers and AI agents build faster than ever, enterprises need a new level of control, visibility, and confidence at the moment software is assembled. Our Nexus One platform helps development, security, and platform teams govern the components,&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Mid-Market Account Executive",
+      "company": "LaunchDarkly",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/158277-mid-market-account-executive-8",
+      "source": "Jobicy",
+      "description": "About the Job: The Mid-Market Account Executive will drive LaunchDarkly's growth across a blended book of net-new and existing accounts. Acting as the \"quarterback\" for a defined book of business, you will develop and execute account strategies, run technical discovery and proof-of-concept cycles, and help customers successfully test, purchase, and adopt LaunchDarkly's platform. Responsibilities: Pipeline&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Enterprise Acquisition Account Executive",
+      "company": "LaunchDarkly",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/158263-enterprise-acquisition-account-executive",
+      "source": "Jobicy",
+      "description": "About the Job: The Enterprise Acquisition Account Executive will drive LaunchDarkly's growth by acquiring new enterprise customers through 100 percent net new logo generation. Owning a defined territory, you will develop and execute strategic account plans, generate new opportunities, and deliver tailored solutions that demonstrate LaunchDarkly's value. This role is ideal for someone who thrives&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
       "title": "Data Analyst, Network Analytics",
       "company": "Quest Analytics",
       "location": "USA",
@@ -2462,198 +2669,241 @@
       ]
     },
     {
-      "title": "Manager Software Test Automation",
-      "company": "Veracyte",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/164860-manager-software-test-automation-2",
-      "source": "Jobicy",
-      "description": "At Veracyte, we offer exciting career opportunities for those interested in joining a pioneering team that is committed to transforming cancer care for patients across the globe. Working at Veracyte enables our employees to not only make a meaningful impact on the lives of patients, but to also learn and grow within a purpose driven&hellip;",
-      "tags": [
-        "qa & testing"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - UK)",
-      "company": "EverAI",
-      "location": "Portugal, UK",
-      "url": "https://jobicy.com/jobs/164858-llm-engineer-post-training-remote-uk",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Netherlands)",
-      "company": "EverAI",
-      "location": "Netherlands, Portugal",
-      "url": "https://jobicy.com/jobs/164846-llm-engineer-post-training-remote-netherlands",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Netherlands-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Poland)",
-      "company": "EverAI",
-      "location": "Poland, Portugal",
-      "url": "https://jobicy.com/jobs/164844-llm-engineer-post-training-remote-poland",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Poland-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Germany)",
-      "company": "EverAI",
-      "location": "Germany, Portugal",
-      "url": "https://jobicy.com/jobs/164842-llm-engineer-post-training-remote-germany",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Germany-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - France)",
-      "company": "EverAI",
-      "location": "France, Portugal",
-      "url": "https://jobicy.com/jobs/164840-llm-engineer-post-training-remote-france",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "France-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Italy)",
-      "company": "EverAI",
-      "location": "Italy, Portugal",
-      "url": "https://jobicy.com/jobs/164838-llm-engineer-post-training-remote-italy",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Portugal-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Portugal)",
-      "company": "EverAI",
-      "location": "Portugal, Spain",
-      "url": "https://jobicy.com/jobs/164835-llm-engineer-post-training-remote-portugal",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Spain-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Spain)",
-      "company": "EverAI",
-      "location": "Spain",
-      "url": "https://jobicy.com/jobs/164831-llm-engineer-post-training-remote-spain",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Spain-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Senior Software Developer",
-      "company": "Loopio Inc.",
-      "location": "Toronto",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
+      "title": "Manager of Solutions Architecture",
+      "company": "Semgrep",
+      "location": "San Francisco",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408",
       "source": "RemoteOK",
-      "description": "Take your career to new heights with Loopio! ðâ¨ Loopio is a workplace that unleashes learning &amp; growth opportunities for our Loopers. We provide autonomous, challenging work that allows each employee to master their craft. We attract and retain people who are naturally curious, have grit and are eager to grow and build their careers. At Loopio, we genuinely support each other, because true success comes from working as #oneteam. Loopio is on the hunt for a Senior Software Developer with an AI engineering background who thrives on solving complex problems and is driven by curiosity. If",
+      "description": "About Semgrep Semgrep, the leader in code security for builders, empowers invention without friction. Teams catch, flag, and fix real issues before they ship, powered by security that learns as they build. Semgrep secures code as itâs written and provides guardrails that pave the road for developers to move fast and stay secure. Built for builders and trusted by security, Semgrep lives where developers work, delivering fixes without breaking flow, and giving security teams visibility, control, and confidence. Semgrep gets smarter as you build, with AI that learns your context to cut false po",
       "tags": [
-        "dev",
+        "exec",
         "design",
-        "amazon",
-        "react",
-        "hr",
+        "sys admin",
+        "infosec",
         "python",
-        "education",
-        "docker",
+        "music",
+        "architecture",
         "technical",
         "customer support",
-        "transcribing",
+        "dev",
         "testing",
-        "marketing",
-        "web dev",
-        "exec",
-        "virtual assistant",
-        "javascript",
-        "elasticsearch",
-        "java",
-        "serverless",
+        "speech",
         "cloud",
-        "php",
-        "sql",
-        "typescript",
-        "node",
-        "ads",
-        "api",
-        "content writing",
         "senior",
-        "ops",
-        "legal",
+        "sales",
+        "golang",
         "medical",
         "engineer",
-        "recruiter",
-        "backend",
         "digital nomad"
       ],
       "verdict": "review",
-      "fit": 34,
+      "fit": 30,
       "reasons": [
         "location unconfirmed — verify it's open to Africa",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - Slovakia)",
+      "company": "EverAI",
+      "location": "Slovakia",
+      "url": "https://jobicy.com/jobs/165446-security-lead-remote-slovakia",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "location unconfirmed — verify it's open to Africa",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - Slovenia)",
+      "company": "EverAI",
+      "location": "Slovenia",
+      "url": "https://jobicy.com/jobs/165445-security-lead-remote-slovenia",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "location unconfirmed — verify it's open to Africa",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - Romania)",
+      "company": "EverAI",
+      "location": "Romania",
+      "url": "https://jobicy.com/jobs/165443-security-lead-remote-romania",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Romania-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - Portugal)",
+      "company": "EverAI",
+      "location": "Portugal",
+      "url": "https://jobicy.com/jobs/165442-security-lead-remote-portugal",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Portugal-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - UK)",
+      "company": "EverAI",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/165441-security-lead-remote-uk",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - Norway)",
+      "company": "EverAI",
+      "location": "Norway",
+      "url": "https://jobicy.com/jobs/165429-security-lead-remote-norway",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "location unconfirmed — verify it's open to Africa",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - Italy)",
+      "company": "EverAI",
+      "location": "Italy",
+      "url": "https://jobicy.com/jobs/165428-security-lead-remote-italy",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Italy-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - France)",
+      "company": "EverAI",
+      "location": "France",
+      "url": "https://jobicy.com/jobs/165427-security-lead-remote-france",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "France-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - Greece)",
+      "company": "EverAI",
+      "location": "Greece",
+      "url": "https://jobicy.com/jobs/165426-security-lead-remote-greece",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "location unconfirmed — verify it's open to Africa",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - Lithuania)",
+      "company": "EverAI",
+      "location": "Lithuania",
+      "url": "https://jobicy.com/jobs/165425-security-lead-remote-lithuania",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "location unconfirmed — verify it's open to Africa",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - Sweden)",
+      "company": "EverAI",
+      "location": "Sweden",
+      "url": "https://jobicy.com/jobs/165424-security-lead-remote-sweden",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "location unconfirmed — verify it's open to Africa",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Security Lead (Remote - Ukraine)",
+      "company": "EverAI",
+      "location": "Ukraine",
+      "url": "https://jobicy.com/jobs/165423-security-lead-remote-ukraine",
+      "source": "Jobicy",
+      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2709,37 +2959,31 @@
       ]
     },
     {
-      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Mexico)",
-      "company": "Truelogic",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/164691-senior-back-end-engineer-net-azure-creative-media-social-mexico",
-      "source": "Jobicy",
-      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 30,
+      "title": "Principal Value Advisor",
+      "company": "Ping Identity",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-principal-value-advisor",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is a",
+      "tags": [],
+      "verdict": "blocked",
+      "fit": 0,
       "reasons": [
-        "Mexico-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
+        "Principal-level — usually 5–10+ yrs, you have ~4"
       ]
     },
     {
-      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil)",
-      "company": "Truelogic",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/164681-senior-back-end-engineer-net-azure-creative-media-social-brazil",
-      "source": "Jobicy",
-      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 30,
+      "title": "Principal Software Engineer, Infrastructure",
+      "company": "Reddit",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-software-engineer-infrastructure",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . The Infrastructure organization has the mission of building and delivering the compute orchestration environ",
+      "tags": [],
+      "verdict": "blocked",
+      "fit": 0,
       "reasons": [
-        "Brazil-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
+        "Principal-level — usually 5–10+ yrs, you have ~4"
       ]
     },
     {
@@ -2931,20 +3175,6 @@
       "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes",
       "source": "WeWorkRemotely",
       "description": "Headquarters: Remote, Germany, EMEA From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, we’re deliv",
-      "tags": [],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Principal-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Principal Software Engineer",
-      "company": "Ping Identity",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-principal-software-engineer",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is a",
       "tags": [],
       "verdict": "blocked",
       "fit": 0,
@@ -3247,46 +3477,14 @@
       ]
     },
     {
-      "title": "Staff DevOps Engineer, Developer Experience (DevEx)",
-      "company": "Demandbase, Inc.",
+      "title": "Principal Technical Marketing Engineer | US | Remote",
+      "company": "Grafana Labs",
       "location": "USA",
-      "url": "https://jobicy.com/jobs/158217-staff-devops-engineer-developer-experience-devex",
+      "url": "https://jobicy.com/jobs/158392-principal-technical-marketing-engineer-us-remote",
       "source": "Jobicy",
-      "description": "Introduction to Demandbase: Demandbase is the only pipeline AI platform that empowers GTM teams to automate growth at scale. With a unified view of data, insights, actions, and outcomes, B2B enterprises can seamlessly align and execute their account-based GTM strategies with confidence. Thousands of businesses trust Demandbase to maximize revenue, minimize waste, and consolidate their&hellip;",
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving&hellip;",
       "tags": [
-        "devops & infrastructure"
-      ],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Staff-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Sr. Staff Platform Engineer",
-      "company": "hims &#038; hers",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/158167-sr-staff-platform-engineer",
-      "source": "Jobicy",
-      "description": "Hims &amp; Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from diagnosis to treatment to delivery. No two people are&hellip;",
-      "tags": [
-        "devops & infrastructure"
-      ],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Staff-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Principal Cloud Software Architect",
-      "company": "Caylent",
-      "location": "Argentina",
-      "url": "https://jobicy.com/jobs/158072-principal-cloud-software-architect",
-      "source": "Jobicy",
-      "description": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology, build intelligent products, and&hellip;",
-      "tags": [
-        "software engineering"
+        "marketing & sales"
       ],
       "verdict": "blocked",
       "fit": 0,
@@ -3295,12 +3493,28 @@
       ]
     },
     {
-      "title": "Staff DevOps Engineer, AI Security",
-      "company": "Zscaler",
-      "location": "Netherlands",
-      "url": "https://jobicy.com/jobs/164781-staff-devops-engineer-ai-security",
+      "title": "Principal Platform Engineer",
+      "company": "CentralReach",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/154365-principal-platform-engineer",
       "source": "Jobicy",
-      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the&hellip;",
+      "description": "CentralReach is a leading provider of autism and IDD care software for Applied Behavior Analysis (ABA), multidisciplinary therapy, and special education. Trusted by more than 200,000 users, we enable therapy providers, educators, and employers to scale the way they deliver ABA and related therapies with innovative technology, market-leading industry expertise, and world-class customer satisfaction. CentralReach’s&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Principal-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Staff DevOps Engineer, Developer Experience (DevEx)",
+      "company": "Demandbase, Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/158217-staff-devops-engineer-developer-experience-devex",
+      "source": "Jobicy",
+      "description": "Introduction to Demandbase: Demandbase is the only pipeline AI platform that empowers GTM teams to automate growth at scale. With a unified view of data, insights, actions, and outcomes, B2B enterprises can seamlessly align and execute their account-based GTM strategies with confidence. Thousands of businesses trust Demandbase to maximize revenue, minimize waste, and consolidate their&hellip;",
       "tags": [
         "devops & infrastructure"
       ],
