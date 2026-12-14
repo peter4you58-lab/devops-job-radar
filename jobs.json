@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13 20:32 UTC",
-  "count": 272,
+  "generated": "2026-12-14 23:46 UTC",
+  "count": 262,
   "summary": {
-    "scanned": 297,
-    "eligible": 159,
-    "review": 73,
-    "blocked": 65
+    "scanned": 282,
+    "eligible": 148,
+    "review": 74,
+    "blocked": 60
   },
   "jobs": [
     {
@@ -94,6 +94,20 @@
       ]
     },
     {
+      "title": "Enterprise Security Engineer",
+      "company": "TRM Labs",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM's Enterprise Security team secures the identities, endpoints, and core SaaS infrastructure used by every employee and contractor, enabling the company to move quickly without taking unnecessary ",
+      "tags": [],
+      "verdict": "eligible",
+      "fit": 66,
+      "reasons": [
+        "remote — anywhere / global"
+      ]
+    },
+    {
       "title": "Security Engineer, Infrastructure",
       "company": "Coinbase",
       "location": "Anywhere in the World",
@@ -164,76 +178,6 @@
       ]
     },
     {
-      "title": "IT Systems Engineer, Mobile Client Platform Engineer",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-mobile-client-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role The Endpoint team (Client Platform Engineering) manages the laptops and handsets every Anthropic employee works on, p",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 66,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "IT Systems Engineer, Client Platform Engineer, macOS",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-macos?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role The Endpoint team (Client Platform Engineering) treats Anthropic's device fleet as a platform we build and run. We ru",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 66,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Professional Services Consultant",
-      "company": "Cribl",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/cribl-professional-services-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - United States Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for both humans and agents, so they can build what’s next. We’re one of the fastest‑growing private companies and a leading player in a massive, fast‑moving market. With a",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 66,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Enterprise Platform Engineer, EMEA",
-      "company": "Abnormal",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - UK About the Role As an Engineer, Enterprise Platforms, you will be a hands-on owner of the collaboration tools our employees use all day. You will administer, automate, and improve them, working alongside identity, endpoints, and the wider SaaS stack. This is a role for someone who sees a problem, figures out the fix, and ships it. Our team is small and the scope is broad. You will have real ownership early, a lot of autonomy, and few layers between you and the people you support. You will turn policies, runbooks, and employee needs into reliable configurations, scripts",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 66,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "IT Systems Engineer, Client Platform Engineer, ChromeOS",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-chromeos?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role The Endpoint team (Client Platform Engineering) manages the devices Anthropic’s people work on, plus the infrastructu",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 66,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
       "title": "Security Engineer, Offensive Security",
       "company": "Dropbox",
       "location": "Anywhere in the World",
@@ -268,20 +212,6 @@
       "url": "https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "WeWorkRemotely",
       "description": "Headquarters: Remote - United States About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. Now we're scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. About the role As a Security Software Engineer, Detection &amp; Response, you'll build the detections, telemetry pipelines, and response",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 66,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "IT Support Specialist, Tier 2",
-      "company": "Keeper Security",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-it-support-specialist-tier-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote, US Description Keeper Security is hiring an IT Support Engineer, Tier 2 to join our IT team and provide advanced technical support for employees, office infrastructure and on-site systems at our El Dorado Hills, CA location. This role requires candidates to be local to the El Dorado Hills area and work on-site a minimum of 3 days per week, with additional on-site coverage as needed for projects, incidents or infrastructure support. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages ",
       "tags": [],
       "verdict": "eligible",
       "fit": 66,
@@ -1121,48 +1051,6 @@
       ]
     },
     {
-      "title": "Security Engineer, RF and Technical Surveillance Countermeasures",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-rf-and-technical-surveillance-countermeasures?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Claude is trained and served on hardware in data centers Anthropic operates and in sites partners build and run for us. DCSE secures that footprint: the sites, the hardware moving",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Security Engineer, Offensive Security",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-security-engineer-offensive-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote-Friendly, United States; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Team The Security Engineering team's mission is to safeguard our AI systems and maintain the trust of our users and society at large. Whe",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Research Engineer / Scientist, Pre-training",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-scientist-pre-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Anthropic is at the forefront of AI research, dedicated to developing safe, ethical, and powerful artificial intelligence. Our mission is to ensu",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
       "title": "Information Security Engineer",
       "company": "Zscaler",
       "location": "Anywhere in the World",
@@ -1401,20 +1289,6 @@
       ]
     },
     {
-      "title": "Security Engineer, IAM",
-      "company": "Dropbox",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - US: Select locations Role Description Security Engineers at Dropbox safeguard our digital ecosystem alongside a diverse team of professionals dedicated to protecting our products and users. Trusted by millions, our mission is to integrate security seamlessly into Dropbox, empowering confident collaboration.&nbsp; In this role, you’ll build and operate the identity and access controls that help Dropbox employees, services, and AI agents access what they need securely. You’ll combine security engineering and automation to strengthen authentication and authorization, enforc",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
       "title": "Inside Sales Representative MM, EMEA (PAM)",
       "company": "Keeper Security",
       "location": "Anywhere in the World",
@@ -1555,54 +1429,12 @@
       ]
     },
     {
-      "title": "Cyber Evaluations Engineer",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-cyber-evaluations-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote-Friendly, United States; San Francisco, CA | Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role We're hiring Cyber Evaluations Engineers to build and run the evaluations that measure cyber-relevant capabilities and safeguard robustness in our models. You'll desi",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Corporate Network Engineer",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-corporate-network-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Corporate Network Engineering designs, builds, and operates the networks in Anthropic's offices around the world: campus switching, Wi-Fi, and edge. We think a good office network",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
       "title": "Manager, CyberSecurity Risk Management",
       "company": "Rubrik Job Board",
       "location": "Anywhere in the World",
       "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-manager-cybersecurity-risk-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "WeWorkRemotely",
       "description": "Headquarters: Remote &nbsp; About the team: The Information Security organization advances the overall state of security at Rubrik through critical initiatives and coordination of large security projects. Information Security builds technologies, tools, and processes to better enable teams at Rubrik to develop secure software and protect data and systems with appropriate security controls. Information Security also develops systems to monitor and respond to attacks against our assets, provides awareness education to teams on security best practices for data protection, and ensures data governa",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Compliance Trust Analyst",
-      "company": "Abnormal",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/abnormal-compliance-trust-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - USA About the Role Abnormal AI is looking for a Trust Analyst II to join the Compliance Trust team within Abnormal’s Trust organization. The Trust organization is made up of the Compliance Trust and Customer Trust teams. This role sits on the Compliance Trust team, which owns the company’s GRC (Governance, Risk, and Compliance) programs. The Compliance Trust team drives internal and external audit readiness, manages enterprise and third-party risk, and leads governance across information security, AI, and data to deliver a foundation to maintain company's information sec",
       "tags": [],
       "verdict": "eligible",
       "fit": 50,
@@ -1836,6 +1668,26 @@
       "fit": 48,
       "reasons": [
         "remote — anywhere / global",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Full Stack Engineer .NET, Angular, Cloud Architecture (12-Month Contract",
+      "company": "DeARX",
+      "location": "South Africa",
+      "url": "https://himalayas.app/companies/dearx/jobs/senior-full-stack-engineer-net-angular-cloud-architecture-12-month-contract?utm_source=api",
+      "source": "Himalayas",
+      "description": "Senior Full Stack Engineer .NET, Angular, Cloud Architecture (12-Month Contract) Duration: 12 Months (Contract) Location: [Remote/Hybrid] Start Date: Immediate / As Agreed Overview We're looking for a Senior Full Stack Developer to join one of our client project teams for a 12-month engagement. This is a hands-on role for a highly experienced engineer with deep expertise in .NET backend and Angular frontend development. The ideal candidate will be confident working across the full stack, with a solid understanding of AI concepts, cloud architecture, and message queueing standard expectations f",
+      "tags": [
+        "full-stack-engineer",
+        "software-engineer",
+        ".net-developer",
+        "web-developer"
+      ],
+      "verdict": "eligible",
+      "fit": 46,
+      "reasons": [
+        "explicitly open to Africa/Nigeria",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2380,39 +2232,6 @@
       ]
     },
     {
-      "title": "Mid-level DevOps Engineer (Remote) - Brazil",
-      "company": "AlphaSights",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/168421-mid-level-devops-engineer-remote-brazil-2",
-      "source": "Jobicy",
-      "description": "The role: AlphaSights' Platform Engineers work hard to make sure we’re performant, highly available and resilient to failures. As a DevOps Engineer, you will be responsible for planning, building and maintaining our core AWS infrastructure and our CI/CD pipelines and toolset. We're looking for people who are interested in designing and executing solutions to a&hellip;",
-      "tags": [
-        "devops & infrastructure"
-      ],
-      "verdict": "review",
-      "fit": 60,
-      "reasons": [
-        "Brazil-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Public Cloud Solution Architect",
-      "company": "Canonical",
-      "location": "LATAM, Canada, USA",
-      "url": "https://jobicy.com/jobs/161108-public-cloud-solution-architect",
-      "source": "Jobicy",
-      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders&hellip;",
-      "tags": [
-        "devops & infrastructure"
-      ],
-      "verdict": "review",
-      "fit": 58,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
       "title": "IT Operations & Security Manager",
       "company": "Valsoft Corporation",
       "location": "Canada Only",
@@ -2503,19 +2322,23 @@
       ]
     },
     {
-      "title": "DevOps & Atlassian Engineer",
-      "company": "Agile Defense",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/168450-devops-atlassian-engineer",
-      "source": "Jobicy",
-      "description": "About Us - Agile Defense is now Maximus. As of November 2026, Agile Defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to Maximus, expanding what we can deliver for defense and national security customers. Our teams support critical missions around the globe, developing specialized technology solutions, turning data into operational advantage, and&hellip;",
+      "title": "Junior Next-Gen Platform Engineer",
+      "company": "Init Norway",
+      "location": "North Macedonia",
+      "url": "https://himalayas.app/companies/init-norway/jobs/junior-next-gen-platform-engineer?utm_source=api",
+      "source": "Himalayas",
+      "description": "Description We’re looking for a motivated Junior Developer to help us build reliable, modern software solutions as part of our growing engineering team. Do you enjoy learning new technologies, writing clean code, and improving a little every day? Are you excited about turning ideas into working features? We're looking for someone who can collaborate closely with teammates, follow established development practices, and help build solid, maintainable applications. This is a hands-on development role where you’ll focus on implementing well-defined features, learning best practices, and growing yo",
       "tags": [
-        "devops & infrastructure"
+        "software-developer",
+        "software-engineer",
+        "full-stack-developer",
+        ".net-developer",
+        "platform-engineer"
       ],
       "verdict": "review",
       "fit": 52,
       "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+        "location unconfirmed — verify it's open to Africa"
       ]
     },
     {
@@ -2589,22 +2412,6 @@
       "company": "Canonical",
       "location": "APAC, EMEA, LATAM, Canada, USA",
       "url": "https://jobicy.com/jobs/150364-software-engineer-python-container-images",
-      "source": "Jobicy",
-      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 48,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Software Developer (Backend SaaS)",
-      "company": "Canonical",
-      "location": "LATAM, Canada, USA",
-      "url": "https://jobicy.com/jobs/161191-software-developer-backend-saas",
       "source": "Jobicy",
       "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders&hellip;",
       "tags": [
@@ -2728,6 +2535,23 @@
       ]
     },
     {
+      "title": "Senior Systems Engineer",
+      "company": "Fueled",
+      "location": "APAC",
+      "url": "https://jobicy.com/jobs/155236-senior-systems-engineer-2",
+      "source": "Jobicy",
+      "description": "Location: Remote — South Asia (Open to applicants located anywhere in South Asia, with a preference for those based in IST or PKT time zones) Fueled is a leading digital strategy, design, and engineering agency. We are a 300+ person team that has designed and built hundreds of digital products and experiences for brands like&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "APAC-tagged — verify it's open to Africa first",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
       "title": "Senior DevOps Engineer",
       "company": "Nearform",
       "location": "UK",
@@ -2758,44 +2582,6 @@
       "fit": 46,
       "reasons": [
         "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Senior Software Engineer (.NET) (f/m/d)",
-      "company": "Apaleo",
-      "location": "Germany",
-      "url": "https://jobicy.com/jobs/152912-senior-software-engineer-net-f-m-d",
-      "source": "Jobicy",
-      "description": "Join Apaleo and Shape the Future of Hospitality Tech! Apaleo is the world’s most open, API-first property management platform powering the next generation of hospitality operations. Its modular, AI-powered infrastructure enables hoteliers to customise their tech stack, automate routine work, and deliver seamless, personalised guest experiences, powered by best-in-class apps and autonomous AI agents that&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 46,
-      "reasons": [
-        "Germany-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Cloud & Network Engineering Team Lead",
-      "company": "General Dynamics Information Technology",
-      "location": "United States",
-      "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/cloud-network-engineering-team-lead?utm_source=api",
-      "source": "Himalayas",
-      "description": "Type of Requisition: Regular Clearance Level Must Currently Possess: None Clearance Level Must Be Able to Obtain: Secret Public Trust/Other Required: None Job Family: IT Infrastructure and Operations Job Qualifications: Skills: Cloud Based Services, Cloud Computing, Leadership Certifications: None Experience: 10 + years of related experience US Citizenship Required: Yes Job Description: The Cloud &amp; Network Engineering Team Lead is responsible for the technical leadership, operational oversight, and personnel management of a team of cloud and network engineers supporting enterprise and tena",
-      "tags": [
-        "cloud-engineer",
-        "network-engineering-manager",
-        "cloud-infrastructure-manager",
-        "cloud-security-engineer",
-        "systems-engineering-management"
-      ],
-      "verdict": "review",
-      "fit": 46,
-      "reasons": [
-        "United states-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2906,6 +2692,38 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: United States About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era. Docker Hardened Images form the foundation agentic code is built on, local and cloud Docker Sandboxes isolate where agents run, and Docker AI Governance sets enterprise-wide policy. Together, they give builders and organizations the confidence to adopt any model, to",
       "tags": [],
+      "verdict": "review",
+      "fit": 40,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Human Resources Generalist",
+      "company": "Caylent",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/168974-human-resources-generalist-2",
+      "source": "Jobicy",
+      "description": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology, build intelligent products, and&hellip;",
+      "tags": [
+        "hr & recruiting"
+      ],
+      "verdict": "review",
+      "fit": 40,
+      "reasons": [
+        "Mexico-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Founding Sales Engineer",
+      "company": "Tracebit",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/161912-founding-sales-engineer",
+      "source": "Jobicy",
+      "description": "Founding Sales Engineer (NY, NY or US Remote) Why we're hiring Tracebit is helping some of the world's best security teams at Snyk, Docker, Riot Games and many more to achieve an 'assume breach' strategy at scale. Tracebit detects intrusions in critical environments using canaries - decoy assets deployed to deceive attackers. We're at a&hellip;",
+      "tags": [
+        "sales"
+      ],
       "verdict": "review",
       "fit": 40,
       "reasons": [
@@ -3051,6 +2869,22 @@
       "fit": 36,
       "reasons": [
         "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Product Manager, Healthcare Platforms & Integrations",
+      "company": "Experian",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
+      "source": "RemoteOK",
+      "description": "Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries. Job Description As the Product Manager, you will own the strategy and roadmap for the eCare NEXT platform that powers Experian Health revenue cycle solutions, including Eligibility, Demograp",
+      "tags": [
+        "product"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -3208,6 +3042,54 @@
       ]
     },
     {
+      "title": "Techical Support Engineer",
+      "company": "Binance",
+      "location": "Singapore",
+      "url": "https://jobicy.com/jobs/169038-techical-support-engineer",
+      "source": "Jobicy",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance&hellip;",
+      "tags": [
+        "technical support"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Singapore-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Forward Deployed Engineer",
+      "company": "Kong Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/161898-forward-deployed-engineer-11",
+      "source": "Jobicy",
+      "description": "Are you ready to unlock intelligence? If you don’t think you meet all of the criteria below but are still interested in the job, please apply. Nobody checks every box - we’re looking for candidates that are particularly strong in a few areas, and have some interest and capabilities in others. About the Role: We&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Enterprise Account Executive - Northeast",
+      "company": "Kong Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/161891-enterprise-account-executive-northeast-2",
+      "source": "Jobicy",
+      "description": "Are you ready to unlock intelligence? If you don’t think you meet all of the criteria below but are still interested in the job, please apply. Nobody checks every box - we’re looking for candidates that are particularly strong in a few areas, and have some interest and capabilities in others. The Mission: We are&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
       "title": "QA Engineer (AI Voice)",
       "company": "Lingaro",
       "location": "Poland",
@@ -3304,83 +3186,22 @@
       ]
     },
     {
-      "title": "Business Development Representative - Nordics",
-      "company": "Chainguard",
-      "location": "Denmark, Netherlands, Sweden, UK",
-      "url": "https://jobicy.com/jobs/168524-business-development-representative-nordics-3",
-      "source": "Jobicy",
-      "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI,&hellip;",
+      "title": "Freelance Junior Community Manager & Platform Support (A2) (Leuven, BE, 3001)",
+      "company": "EIT Food",
+      "location": "Belgium, Germany, Netherlands, Poland, Spain, United Kingdom",
+      "url": "https://himalayas.app/companies/eit-food/jobs/freelance-junior-community-manager-platform-support-a2-leuven-be-3001?utm_source=api",
+      "source": "Himalayas",
+      "description": "ABOUT EIT FOOD The EIT Community is looking for an experienced and hands-on Freelance Community Manager &amp; Platform Support to support the activities of two cross-KIC clusters: Innovation &amp; Business Creation (InnoBC) and Regional Innovation &amp; Internationalisation during 2027 and 2028. A central element of the assignment will be the further development and active use of Gate2EITcommunity, our matchmaking and community platform connecting startups and programme participants with mentors, investors, Business Angels and other members of the wider EIT innovation ecosystem. Several EIT Co",
       "tags": [
-        "business development"
+        "community-manager",
+        "community-support-specialist",
+        "platform-support-specialist",
+        "social-media-community-manager"
       ],
       "verdict": "review",
       "fit": 36,
       "reasons": [
-        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Fullstack Data Scientist - freelancer",
-      "company": "Lingaro",
-      "location": "Poland",
-      "url": "https://jobicy.com/jobs/168495-fullstack-data-scientist-freelancer",
-      "source": "Jobicy",
-      "description": "Tasks: Lead discovery and solution design for GenAI use cases, translating business problems into concrete architectures (LLM decision, RAGs, fine-tuning, agents, guardrails). Build end-to-end GenAI applications: data ingestion, retrieval layer, orchestration (e.g. LangChain/LlamaIndex/LangGraph), API/backend, and simple UI where needed. Design and implement RAG pipelines with vector databases, hybrid search, rerankers, query transformation, and evaluation frameworks&hellip;",
-      "tags": [
-        "data science & analytics"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Poland-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Cyber Watch Analyst 1, Swing Shift",
-      "company": "Agile Defense",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/168433-cyber-watch-analyst-1-swing-shift",
-      "source": "Jobicy",
-      "description": "About Us - Agile Defense is now Maximus. As of November 2026, Agile Defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to Maximus, expanding what we can deliver for defense and national security customers. Our teams support critical missions around the globe, developing specialized technology solutions, turning data into operational advantage, and&hellip;",
-      "tags": [
-        "cybersecurity"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Cyber Watch Analyst 1, Night Shift",
-      "company": "Agile Defense",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/168428-cyber-watch-analyst-1-night-shift",
-      "source": "Jobicy",
-      "description": "About Us - Agile Defense is now Maximus. As of November 2026, Agile Defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to Maximus, expanding what we can deliver for defense and national security customers. Our teams support critical missions around the globe, developing specialized technology solutions, turning data into operational advantage, and&hellip;",
-      "tags": [
-        "cybersecurity"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Platform Product Manager - Healthcare SaaS",
-      "company": "Quest Analytics",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/160291-platform-product-manager-healthcare-saas",
-      "source": "Jobicy",
-      "description": "At Quest Analytics®, we build technology that helps health plans navigate some of the most complex challenges in healthcare. We’re searching for a Platform Product Manager to own the shared capabilities our product teams build on. You’ll own the “what and why” for those capabilities, then bring Engineering, Architecture, Data, Regulatory, Legal, Client Services, and&hellip;",
-      "tags": [
-        "product & operations"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+        "United kingdom-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -3395,6 +3216,23 @@
       "fit": 34,
       "reasons": [
         "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Revenue Forecasting & Operations Business Partner",
+      "company": "Caylent",
+      "location": "Brazil",
+      "url": "https://jobicy.com/jobs/168983-senior-revenue-forecasting-operations-business-partner-2",
+      "source": "Jobicy",
+      "description": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology, build intelligent products, and&hellip;",
+      "tags": [
+        "finance & accounting"
+      ],
+      "verdict": "review",
+      "fit": 34,
+      "reasons": [
+        "Brazil-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -3476,6 +3314,57 @@
       "fit": 30,
       "reasons": [
         "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Sales Engineer",
+      "company": "EDB",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/168962-senior-sales-engineer-13",
+      "source": "Jobicy",
+      "description": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Software Engineer, Systems Architecture",
+      "company": "Valinor Enterprises, Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/161726-software-engineer-systems-architecture",
+      "source": "Jobicy",
+      "description": "Valinor is a new type of defense and government tech company focused on solving the problems others don't. Our unique model of centralized go-to-market and decentralized engineering allows us to move with unparalleled efficiency to identify unmet needs, build right-sized solutions, and get products where they matter most - in the hands of users. Unlike&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Forward Deployed Engineer (AI Agent)",
+      "company": "Cresta",
+      "location": "Australia",
+      "url": "https://jobicy.com/jobs/155182-senior-forward-deployed-engineer-ai-agent",
+      "source": "Jobicy",
+      "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Australia-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -3565,23 +3454,6 @@
       ]
     },
     {
-      "title": "Senior Technical Support Engineer",
-      "company": "Chainguard",
-      "location": "UK",
-      "url": "https://jobicy.com/jobs/161071-senior-technical-support-engineer-2",
-      "source": "Jobicy",
-      "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI,&hellip;",
-      "tags": [
-        "technical support"
-      ],
-      "verdict": "review",
-      "fit": 30,
-      "reasons": [
-        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
       "title": "Staff Software Engineer - Data Platform & Entity Resolution",
       "company": "6sense",
       "location": "US Only",
@@ -3614,17 +3486,19 @@
       ]
     },
     {
-      "title": "Staff+ Software Engineer, Deployment",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Every change to Anthropic's software has to reach production somehow: new code, runtime configuration, feature flags, infrastructure changes. Our",
-      "tags": [],
+      "title": "Platform Software Engineer - Staff/Principal",
+      "company": "Seeq",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
+      "source": "RemoteOK",
+      "description": "At Seeq, we develop advanced analytics solutions for industrial process data, enabling companies in pharmaceuticals, energy, and manufacturing to derive actionable insights. Our innovative products integrate cutting-edge technologies and data-processing capabilities, connecting to complex data sources and delivering impactful analytics.Â As a fully remote company, Seeq fosters collaboration using tools like Zoom, Slack, and our own Qube Virtual Office. With a focus on agile principles, our team of talented engineers is dedicated to building products that exceed customer expectations while nurt",
+      "tags": [
+        "programming"
+      ],
       "verdict": "blocked",
       "fit": 0,
       "reasons": [
-        "Staff-level — usually 5–10+ yrs, you have ~4"
+        "Principal-level — usually 5–10+ yrs, you have ~4"
       ]
     },
     {
@@ -3639,20 +3513,6 @@
       "fit": 0,
       "reasons": [
         "Staff-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Director of Infrastructure & SRE",
-      "company": "SentiLink",
-      "location": "USA Only",
-      "url": "https://weworkremotely.com/remote-jobs/sentilink-director-of-infrastructure-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work",
-      "tags": [],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Director-level — usually 5–10+ yrs, you have ~4"
       ]
     },
     {
@@ -3709,34 +3569,6 @@
       "fit": 0,
       "reasons": [
         "Principal-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Staff / Senior Data Center Security Engineer",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Claude is trained and served on hardware in data centers Anthropic operates and in sites partners build and run for us. DCSE secures that footprint: the sites, the hardware moving",
-      "tags": [],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Staff-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Staff+ Application Security Engineer",
-      "company": "Anthropic",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role: Anthropic's Application Security team secures the systems that build, serve, and increasingly are Claude. The attack surface is unlike most AppS",
-      "tags": [],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Staff-level — usually 5–10+ yrs, you have ~4"
       ]
     },
     {
@@ -4034,20 +3866,6 @@
       ]
     },
     {
-      "title": "Director, Professional Services",
-      "company": "Abnormal",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/abnormal-director-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - USA About the Role Abnormal AI is hiring a Global Director of Professional Services to set the vision and growth strategy for our global services organization. You’ll lead the teams that help enterprise customers implement Abnormal and migrate from legacy Secure Email Gateways (SEGs). You’ll own delivery performance across regions and build a services model that helps customers go live faster and with less disruption. You’ll help to build our new product implementation strategy as Abnormal AI becomes a multi-product behavioral security platform.&nbsp; Who You Are You’re ",
-      "tags": [],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Director-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
       "title": "Staff Security Engineer - SecOps & Threats",
       "company": "6sense",
       "location": "Anywhere in the World",
@@ -4068,20 +3886,6 @@
       "url": "https://weworkremotely.com/remote-jobs/6sense-staff-security-engineer-appsec?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "WeWorkRemotely",
       "description": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.&nbsp; We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. &nbsp;Every 6sensor plays a part in deﬁning the future of our industry-leading technology.&nbsp; 6sense is a place where difference-makers roll up their sleeves, tak",
-      "tags": [],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Staff-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Staff Solutions Engineer (US East)",
-      "company": "Coder Technologies Inc.",
-      "location": "USA Only",
-      "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-staff-solutions-engineer-us-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States Coder is hiring a Staff Solutions Engineer to support our growing customer base. Your deep platform engineering and AI development knowledge, helps enterprises remove friction from coding, and keeps developers in flow. You partner with Account Executives, and Global 2000 prospects, to verify proper fit and value of Coder solutions for human and agentic development. Together we design, demo, and troubleshoot environments that transform how teams ship code. What you’ll do here: Own the technical relationship with prospects through pre‑sales, and efficiently manage tow",
       "tags": [],
       "verdict": "blocked",
       "fit": 0,
@@ -4143,6 +3947,76 @@
       "fit": 0,
       "reasons": [
         "Director-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Director, RevOps Strategy & Operations",
+      "company": "Keeper Security",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-director-revops-strategy-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote, US Description Keeper Security is hiring an experienced and strategic Director, RevOps Strategy &amp; Operations to lead revenue operations strategy and drive operational excellence across the organization. This role will optimize revenue processes, systems, forecasting, reporting, and performance management to support scalable growth and cross-functional alignment. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates who live near our global headquarters in Chicago. Keeper’s cybersecurity software is trusted b",
+      "tags": [],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Director-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "GTM Solutions Management Director",
+      "company": "Ping Identity",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-gtm-solutions-management-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is a",
+      "tags": [],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Director-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Director, Enterprise Sales",
+      "company": "Keeper Security",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-director-enterprise-sales?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote, US Description Keeper Security is hiring a Director of Enterprise Sales to drive revenue growth within the enterprise segment for North America Private Sector. This is a 100% remote position. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and be responsible for leading enterprise sales. About Keeper Keeper Security is transforming cybersecurity for people and organizations globally. Keepe",
+      "tags": [],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Director-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Director, Sales - SLED",
+      "company": "Ping Identity",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is a",
+      "tags": [],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Director-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Staff Platform Security Engineer",
+      "company": "Gemini",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/gemini-staff-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: New York, New York; Miami, Florida; Remote (USA) About the Company Gemini is a global crypto and Web3 platform founded by Cameron and Tyler Winklevoss in 2014, offering a wide range of simple, reliable, and secure crypto products and services to individuals and institutions in over 70 countries. Our mission is to unlock the next era of financial, creative, and personal freedom by providing trusted access to the decentralized future. We envision a world where crypto reshapes the global financial system, internet, and money to create greater choice, independence, and opportunity fo",
+      "tags": [],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Staff-level — usually 5–10+ yrs, you have ~4"
       ]
     }
   ]
