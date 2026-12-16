@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14 23:46 UTC",
-  "count": 262,
+  "generated": "2026-12-16 01:41 UTC",
+  "count": 252,
   "summary": {
-    "scanned": 282,
-    "eligible": 148,
-    "review": 74,
-    "blocked": 60
+    "scanned": 275,
+    "eligible": 144,
+    "review": 68,
+    "blocked": 63
   },
   "jobs": [
     {
@@ -89,6 +89,25 @@
       "tags": [],
       "verdict": "eligible",
       "fit": 70,
+      "reasons": [
+        "remote — anywhere / global"
+      ]
+    },
+    {
+      "title": "Platform Engineer",
+      "company": "Kagi",
+      "location": "Worldwide",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+      "source": "RemoteOK",
+      "description": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user. About the Platform Services Team The Platform team is responsible for the foundational services that every Kagi product depe",
+      "tags": [
+        "dev",
+        "engineer",
+        "programming",
+        "api"
+      ],
+      "verdict": "eligible",
+      "fit": 66,
       "reasons": [
         "remote — anywhere / global"
       ]
@@ -650,6 +669,20 @@
       ]
     },
     {
+      "title": "DevSecOps Engineer, Configuration and Release Management SME (Remote Opportunity)",
+      "company": "VetsEZ",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Atlanta, GA We are currently looking for a DevSecOps Engineer, Configuration and Release Management SME for a 100% remote position supporting a large federal government healthcare modernization project. This role will support the Department of Veterans Affairs (VA) Health Data Management (HDM) Program, overseeing configuration management, release engineering, and deployment automation using Jenkins and GitHub Enterprise. The selected candidate will provide technical guidance to development teams, enhance continuous integration and continuous deployment (CI/CD) pipelines, and lead",
+      "tags": [],
+      "verdict": "eligible",
+      "fit": 54,
+      "reasons": [
+        "remote — anywhere / global"
+      ]
+    },
+    {
       "title": "Enterprise Sales Engineer",
       "company": "Datadog",
       "location": "Anywhere in the World",
@@ -712,20 +745,6 @@
       "url": "https://weworkremotely.com/remote-jobs/pinterest-manager-ii-engineering-kubernetes-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "WeWorkRemotely",
       "description": "Headquarters: San Francisco, CA, US; Remote, CA, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the&nbsp; flexibility to do your best work. Creating a career you",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 54,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Regional Manager, Sales Engineering - Key Accounts (East)",
-      "company": "Datadog",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/datadog-regional-manager-sales-engineering-key-accounts-east?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: New York, USA, Remote As a Regional Manager, Sales Engineering, you will lead a team of Sales Engineers and frontline leaders, driving technical execution, operational excellence, and team development across your region. You’ll act as a force multiplier by owning team performance, shaping execution standards, and partnering closely with Sales leadership to influence strategy, improve outcomes, and scale impact beyond individual deals. What You’ll Do: Lead, coach, and develop a team of Sales Engineers, driving performance, engagement, and long-term career growth through regular fe",
       "tags": [],
       "verdict": "eligible",
       "fit": 54,
@@ -861,34 +880,6 @@
       "url": "https://weworkremotely.com/remote-jobs/ignition-inc-msp-mac-help-desk-guru-work-from-home?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "WeWorkRemotely",
       "description": "Headquarters: ignitionit.com URL: https://ignitionit.com Fully Remote · Work from home · Full-time (Eastern or Pacific time zones) · Apple-first&nbsp; TL;DR ignitionit.com is a seasoned, Apple-first MSP — in business for almost 30 years — and we're hiring a Help Desk Technician to be the friendly, capable first voice our clients reach when something isn't working. This position is a remote, work-from-home, full-time role. We've written this as a junior-to-mid-level job description because that's where most great people start on our team. But if you're more seasoned — comfortable in identity, M",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Software Engineer, Developer Platform",
-      "company": "Upstart",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using mo",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Software Engineer, Delivery",
-      "company": "Upstart",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using mo",
       "tags": [],
       "verdict": "eligible",
       "fit": 50,
@@ -1527,20 +1518,6 @@
       ]
     },
     {
-      "title": "Manager Security Engineer, Operations",
-      "company": "Fivetran",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/fivetran-manager-security-engineer-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote, Massachusetts, United States, AMER From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. ",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
       "title": "Forward Deployed Engineer (SDEV)",
       "company": "PagerDuty",
       "location": "Anywhere in the World",
@@ -1611,22 +1588,6 @@
       ]
     },
     {
-      "title": "Software Engineer (L2) Supernetwork",
-      "company": "Twilio",
-      "location": "Ireland",
-      "url": "https://jobicy.com/jobs/164140-software-engineer-l2-supernetwork",
-      "source": "Jobicy",
-      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
       "title": "Senior Sales Engineer - SoCal",
       "company": "Datadog",
       "location": "Anywhere in the World",
@@ -1668,26 +1629,6 @@
       "fit": 48,
       "reasons": [
         "remote — anywhere / global",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Senior Full Stack Engineer .NET, Angular, Cloud Architecture (12-Month Contract",
-      "company": "DeARX",
-      "location": "South Africa",
-      "url": "https://himalayas.app/companies/dearx/jobs/senior-full-stack-engineer-net-angular-cloud-architecture-12-month-contract?utm_source=api",
-      "source": "Himalayas",
-      "description": "Senior Full Stack Engineer .NET, Angular, Cloud Architecture (12-Month Contract) Duration: 12 Months (Contract) Location: [Remote/Hybrid] Start Date: Immediate / As Agreed Overview We're looking for a Senior Full Stack Developer to join one of our client project teams for a 12-month engagement. This is a hands-on role for a highly experienced engineer with deep expertise in .NET backend and Angular frontend development. The ideal candidate will be confident working across the full stack, with a solid understanding of AI concepts, cloud architecture, and message queueing standard expectations f",
-      "tags": [
-        "full-stack-engineer",
-        "software-engineer",
-        ".net-developer",
-        "web-developer"
-      ],
-      "verdict": "eligible",
-      "fit": 46,
-      "reasons": [
-        "explicitly open to Africa/Nigeria",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2260,35 +2201,19 @@
       ]
     },
     {
-      "title": "Devops Engineer (AWS)",
-      "company": "Particle41",
-      "location": "Argentina",
-      "url": "https://jobicy.com/jobs/161429-devops-engineer-aws",
-      "source": "Jobicy",
-      "description": "As a DevOps Engineer (AWS) at Particle41, you will play a crucial role in enhancing our software development and IT operations processes. The ideal candidate will have a strong background in both software development and IT operations, with a focus on automating and streamlining processes to achieve efficient and reliable software delivery for our customers.&hellip;",
+      "title": "Splunk SOAR Engineer II",
+      "company": "UV Cyber",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
+      "source": "RemoteOK",
+      "description": "Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of experience, the UltraViolet Cyber security-as-code platform combines technology innovation and human expertise to make advanced real-time cybersecurity accessible for all organizations by eliminating risks of separate red and blue teams. By creating continuously optimized identification, detection, and resilience from todayâs dynamic threat landscape, UltraVi",
       "tags": [
-        "devops & infrastructure"
+        "devops"
       ],
       "verdict": "review",
-      "fit": 56,
+      "fit": 52,
       "reasons": [
-        "Argentina-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Platform Engineer",
-      "company": "Defense Unicorns",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/161246-platform-engineer-3",
-      "source": "Jobicy",
-      "description": "EMPLOYER IS A CONTRACTOR FOR THE U.S. GOVERNMENT. THIS POSITION REQUIRES U.S. CITIZENSHIP. Role Description We are seeking a talented and experienced Platform Engineer to join our team. Possessing strong proficiency with Kubernetes, the ideal candidate will play a crucial role in the development and maintenance of our platform, demonstrating a strong understanding of system&hellip;",
-      "tags": [
-        "devops & infrastructure"
-      ],
-      "verdict": "review",
-      "fit": 56,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -2306,39 +2231,39 @@
       ]
     },
     {
-      "title": "Devops Engineer (Azure)",
-      "company": "Particle41",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/161433-devops-engineer-azure",
+      "title": "Platform Engineer - FedD180/FedD181",
+      "company": "Defense Unicorns",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/162137-platform-engineer-fedd180-fedd181",
       "source": "Jobicy",
-      "description": "As a DevOps Engineer (Azure) at Particle41, you will play a crucial role in enhancing our software development and IT operations processes. The ideal candidate will have a strong background in both software development and IT operations, with a focus on automating and streamlining processes to achieve efficient and reliable software delivery for our customers.&hellip;",
+      "description": "EMPLOYER IS A CONTRACTOR FOR THE U.S. GOVERNMENT. THIS POSITION WILL REQUIRE AN ACTIVE SECRET CLEARANCE TO APPLY. Defense Unicorns is seeking a Platform Engineer to join our platform team — a combined DevOps and Site Reliability Engineering team responsible for the development, maintenance, and reliability of a cloud-based platform environment. The ideal candidate is&hellip;",
       "tags": [
         "devops & infrastructure"
       ],
       "verdict": "review",
       "fit": 52,
       "reasons": [
-        "Mexico-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
-      "title": "Junior Next-Gen Platform Engineer",
-      "company": "Init Norway",
-      "location": "North Macedonia",
-      "url": "https://himalayas.app/companies/init-norway/jobs/junior-next-gen-platform-engineer?utm_source=api",
+      "title": "Forward Deployed Engineer SAP Basis & Cloud (m/f/d)",
+      "company": "Zoi",
+      "location": "Mexico, Portugal, Spain",
+      "url": "https://himalayas.app/companies/zoi/jobs/forward-deployed-engineer-sap-basis-cloud-m-f-d?utm_source=api",
       "source": "Himalayas",
-      "description": "Description We’re looking for a motivated Junior Developer to help us build reliable, modern software solutions as part of our growing engineering team. Do you enjoy learning new technologies, writing clean code, and improving a little every day? Are you excited about turning ideas into working features? We're looking for someone who can collaborate closely with teammates, follow established development practices, and help build solid, maintainable applications. This is a hands-on development role where you’ll focus on implementing well-defined features, learning best practices, and growing yo",
+      "description": "YOUR BRILLIANT FUTURE IN TECH IS NOW Welcome to the world of Zoi ! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don't just advise: we implement, operate, and scale solutions that turn AI adoption into competitive advantage. We are expanding our European teams in Lisbon, Barcelona, Figueres, Sevilla and Las Palmas. We are also looking for support at our international locations in Guadalajara and Mexico City. Just choose your favorite Zoi city! Travel between our locations is possible. WHAT YOU DO Manage end-to-end SAP i",
       "tags": [
-        "software-developer",
-        "software-engineer",
-        "full-stack-developer",
-        ".net-developer",
-        "platform-engineer"
+        "forward-deployed-engineer",
+        "sap-basis-engineer",
+        "sap-cloud-engineer",
+        "sap-technical-consultant",
+        "cloud-infrastructure-engineer"
       ],
       "verdict": "review",
       "fit": 52,
       "reasons": [
-        "location unconfirmed — verify it's open to Africa"
+        "Spain-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -2475,21 +2400,6 @@
       ]
     },
     {
-      "title": "Senior Finance Analytics Engineer",
-      "company": "LiveKit",
-      "location": "USA Only",
-      "url": "https://weworkremotely.com/remote-jobs/livekit-senior-finance-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. &nbsp; About You Finance data is the most unforgiving data in the company. When an analytics dashboard is off, someone refreshes it. When a revenue model is off, someo",
-      "tags": [],
-      "verdict": "review",
-      "fit": 46,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
       "title": "Sr. DevOps Engineer 2 - Unite Services",
       "company": "Intermedia",
       "location": "Europe Only",
@@ -2531,6 +2441,23 @@
       "fit": 46,
       "reasons": [
         "North america-tagged — verify it's open to Africa first",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Site Reliability Engineer",
+      "company": "Fastly",
+      "location": "Australia, Singapore",
+      "url": "https://jobicy.com/jobs/169122-senior-site-reliability-engineer-11",
+      "source": "Jobicy",
+      "description": "Fastly helps people stay better connected with the things they love. Fastly’s edge cloud platform enables customers to create great digital experiences quickly, securely, and reliably by processing, serving, and securing our customers’ applications as close to their end-users as possible — at the edge of the Internet. The platform is designed to take advantage&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Australia-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2731,46 +2658,6 @@
       ]
     },
     {
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "company": "Mitre Media",
-      "location": "USA, Canada, USA timezones",
-      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "source": "Remotive",
-      "description": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data, tools, and advertising solutions. Join our lean, entrepreneurial team to shape the future of AI-powered investing from your location ±3 hours from Eastern Time. Our users are deeply engaged, spending",
-      "tags": [
-        "api",
-        "css",
-        "docker",
-        "elasticsearch",
-        "fullstack",
-        "html",
-        "javascript",
-        "kubernetes",
-        "postgresql",
-        "react",
-        "ror",
-        "ruby/rails",
-        "ai/ml",
-        "cad",
-        "advertising",
-        "redis",
-        "es6",
-        "web applications",
-        "mysql",
-        "nlp",
-        "fintech",
-        "micro services",
-        "github",
-        "system architecture"
-      ],
-      "verdict": "review",
-      "fit": 38,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
       "title": "Customer Service Representative",
       "company": "ShyftOff",
       "location": "USA",
@@ -2869,22 +2756,6 @@
       "fit": 36,
       "reasons": [
         "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Product Manager, Healthcare Platforms & Integrations",
-      "company": "Experian",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767",
-      "source": "RemoteOK",
-      "description": "Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries. Job Description As the Product Manager, you will own the strategy and roadmap for the eCare NEXT platform that powers Experian Health revenue cycle solutions, including Eligibility, Demograp",
-      "tags": [
-        "product"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -3122,89 +2993,6 @@
       ]
     },
     {
-      "title": "Junior Back-End Engineer - Management Solutions (Mexico)",
-      "company": "Truelogic",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/168603-junior-back-end-engineer-management-solutions-mexico",
-      "source": "Jobicy",
-      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Mexico-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Junior Back-End Engineer - Management Solutions (Brazil)",
-      "company": "Truelogic",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/168602-junior-back-end-engineer-management-solutions-brazil",
-      "source": "Jobicy",
-      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Brazil-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Reinforcement Learning Engineer",
-      "company": "Bugcrowd",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/168569-reinforcement-learning-engineer",
-      "source": "Jobicy",
-      "description": "Founded in 2012, Bugcrowd is the preemptive security platform that unifies exposure discovery and assessment, offensive testing, and intelligence shaped by AI and human insight to help organizations avoid, discover, and validate real-world risk. Bugcrowd helps security teams move faster by identifying the exposures that matter most so they can act first and stay ahead&hellip;",
-      "tags": [
-        "cybersecurity"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Partner Sales Engineer - West",
-      "company": "Chainguard",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/161411-partner-sales-engineer-west",
-      "source": "Jobicy",
-      "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI,&hellip;",
-      "tags": [
-        "sales"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Freelance Junior Community Manager & Platform Support (A2) (Leuven, BE, 3001)",
-      "company": "EIT Food",
-      "location": "Belgium, Germany, Netherlands, Poland, Spain, United Kingdom",
-      "url": "https://himalayas.app/companies/eit-food/jobs/freelance-junior-community-manager-platform-support-a2-leuven-be-3001?utm_source=api",
-      "source": "Himalayas",
-      "description": "ABOUT EIT FOOD The EIT Community is looking for an experienced and hands-on Freelance Community Manager &amp; Platform Support to support the activities of two cross-KIC clusters: Innovation &amp; Business Creation (InnoBC) and Regional Innovation &amp; Internationalisation during 2027 and 2028. A central element of the assignment will be the further development and active use of Gate2EITcommunity, our matchmaking and community platform connecting startups and programme participants with mentors, investors, Business Angels and other members of the wider EIT innovation ecosystem. Several EIT Co",
-      "tags": [
-        "community-manager",
-        "community-support-specialist",
-        "platform-support-specialist",
-        "social-media-community-manager"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "United kingdom-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
       "title": "Senior Security Engineer, Detection and Response",
       "company": "Docker",
       "location": "UK Only",
@@ -3220,19 +3008,36 @@
       ]
     },
     {
-      "title": "Senior Revenue Forecasting & Operations Business Partner",
-      "company": "Caylent",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/168983-senior-revenue-forecasting-operations-business-partner-2",
+      "title": "Senior Serverless Architect (AWS)",
+      "company": "Dev Technology Group, Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/169183-senior-serverless-architect-aws",
       "source": "Jobicy",
-      "description": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology, build intelligent products, and&hellip;",
+      "description": "Senior Serverless Architect (AWS), #1137 Event-Driven Architecture • AWS Serverless • Autonomous Services Location: Remote-First (travel to client sites in D.C. Metro area with minimal notice required.) Clearance: U.S. Citizenship is required. Must be able to obtain and maintain a DHS Public Trust A Role with Purpose and Impact Dev Technology is expanding the size&hellip;",
       "tags": [
-        "finance & accounting"
+        "software engineering"
       ],
       "verdict": "review",
       "fit": 34,
       "reasons": [
-        "Brazil-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior AWS Solutions Architect – Technical Lead",
+      "company": "Dev Technology Group, Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/169173-senior-aws-solutions-architect-technical-lead",
+      "source": "Jobicy",
+      "description": "Senior AWS Solutions Architect – Technical Lead #1144 Event-Driven Architecture • AWS Serverless • Autonomous Services Location: Remote-First - Occaisional tavel to client sites in D.C. Metro area Clearance: U.S. Citizenship is required. Must be able to obtain and maintain a DHS Public Trust A Role with Purpose and Impact The AWS Senior Serverless Architect&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "review",
+      "fit": 34,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -3314,6 +3119,23 @@
       "fit": 30,
       "reasons": [
         "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Technical Lead - Golang",
+      "company": "Nearform",
+      "location": "UK",
+      "url": "https://jobicy.com/jobs/162099-technical-lead-golang",
+      "source": "Jobicy",
+      "description": "This is a permanent, full-time remote opportunity open to candidates based in the UK. While the role is primarily remote, occasional travel to client sites across the UK may be required to attend meetings, workshops and other project-related activities. About Nearform Nearform is an independent team of data &amp; AI experts, engineers, and designers who&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -3483,22 +3305,6 @@
       "fit": 0,
       "reasons": [
         "work-authorization wall (must be located in)"
-      ]
-    },
-    {
-      "title": "Platform Software Engineer - Staff/Principal",
-      "company": "Seeq",
-      "location": "Canada Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
-      "source": "RemoteOK",
-      "description": "At Seeq, we develop advanced analytics solutions for industrial process data, enabling companies in pharmaceuticals, energy, and manufacturing to derive actionable insights. Our innovative products integrate cutting-edge technologies and data-processing capabilities, connecting to complex data sources and delivering impactful analytics.Â As a fully remote company, Seeq fosters collaboration using tools like Zoom, Slack, and our own Qube Virtual Office. With a focus on agile principles, our team of talented engineers is dedicated to building products that exceed customer expectations while nurt",
-      "tags": [
-        "programming"
-      ],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Principal-level — usually 5–10+ yrs, you have ~4"
       ]
     },
     {
@@ -4017,6 +3823,20 @@
       "fit": 0,
       "reasons": [
         "Staff-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Director, Sales (Nordics & Eastern Europe)",
+      "company": "Ping Identity",
+      "location": "Anywhere in the World",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-director-sales-nordics-eastern-europe-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Netherlands - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identit",
+      "tags": [],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Director-level — usually 5–10+ yrs, you have ~4"
       ]
     }
   ]
