@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24 12:54 UTC",
-  "count": 243,
+  "generated": "2026-12-25 12:46 UTC",
+  "count": 245,
   "summary": {
     "scanned": 255,
-    "eligible": 108,
-    "review": 95,
-    "blocked": 52
+    "eligible": 103,
+    "review": 102,
+    "blocked": 50
   },
   "jobs": [
     {
@@ -128,22 +128,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
       "source": "RemoteOK",
       "description": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process management, and enterprise application integrations. The Pega Developer will work closely with solution architects, Business Analysts, and cross-functional teams to deliver secure, scalable, and high-quality solutions within an Agile SAFe environment. The candidate must reside within the continental US. Responsibilities: Design, develop, and maintain enterprise ap",
-      "tags": [
-        "devops"
-      ],
-      "verdict": "eligible",
-      "fit": 66,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Assistant General Counsel",
-      "company": "Thomson Reuters",
-      "location": "Europe",
-      "url": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
-      "source": "RemoteOK",
-      "description": "Job Description Thomson Reuters is seeking an experienced, commercially minded, and people-focusedÂ Assistant General Counsel Â to join our Legal &amp; Privacy function. Reporting directly to the Chief Privacy Officer, this senior leadership role will be integral to advancing Thomson Reuters' global privacy strategy, leading a geographically distributed team of privacy lawyers, and ensuring robust data protection and cybersecurity legal compliance across our worldwide operations. This is a unique opportunity for a privacy leader who thrives at the intersection of law, technology, and global re",
       "tags": [
         "devops"
       ],
@@ -337,6 +321,37 @@
       ]
     },
     {
+      "title": "IT & Security Lead",
+      "company": "OpsMill",
+      "location": "Worldwide",
+      "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
+      "source": "RemoteOK",
+      "description": "About OpsMill OpsMill builds the foundation for infrastructure automation. With Infrahub at the core, network and infrastructure teams build the automation platform their business needs, and spend their engineering time on what is specific to their business instead of on the parts every team has to build. Our products include Infrahub, the data foundation for automation and AI workflows, and Infrahub Sync, with more products in development. We are a commercial open-source company founded by infrastructure automation practitioners. We are also the steward of the Nornir open-source project, and ",
+      "tags": [
+        "infosec",
+        "design",
+        "saas",
+        "education",
+        "technical",
+        "customer support",
+        "dev",
+        "exec",
+        "finance",
+        "cloud",
+        "admin",
+        "ops",
+        "engineer",
+        "part time",
+        "digital nomad"
+      ],
+      "verdict": "eligible",
+      "fit": 60,
+      "reasons": [
+        "remote — anywhere / global",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
       "title": "Senior Solutions Architect, Deployment Readiness Engineering - DSX OS",
       "company": "NVIDIA",
       "location": "USA Only",
@@ -509,41 +524,6 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using mo",
       "tags": [],
-      "verdict": "eligible",
-      "fit": 60,
-      "reasons": [
-        "remote — anywhere / global",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Solution Architect, New Logo (Presales)",
-      "company": "JFrog",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/jfrog-solution-architect-new-logo-presales?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote, US At JFrog, we’re reinventing DevOps to help the world’s greatest companies innovate -- and we want you along for the ride. This is a special place with a unique combination of brilliance, spirit and just all-around great people. Here, if you’re willing to do more, your career can take off. And since software plays a central role in everyone’s lives, you’ll be part of an important mission. Thousands of customers, including the majority of the Fortune 100, trust JFrog to manage, accelerate, and secure their software delivery from code to production -- a concept we call “l",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 60,
-      "reasons": [
-        "remote — anywhere / global",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Senior DevOps Engineer",
-      "company": "WebEngage",
-      "location": "India",
-      "url": "https://himalayas.app/companies/webengage/jobs/senior-devops-engineer?utm_source=api",
-      "source": "Himalayas",
-      "description": "About Us: WebEngage is a customer data platform and marketing automation suite that makes user engagement and retention simplified. A 13 year vintage rock solid SaaS play growing near-profitably on the back of great product and service experience. Offers a single dashboard solution to consumer companies to unify and analyse their customer data, engage with customers across multiple channels and personalise every message including in-line content on the web / mobile apps. We work with thousands of brands worldwide, across industries like E-Commerce, Edtech, Fintech, Foodtech, Media &amp; Public",
-      "tags": [
-        "devops-engineer",
-        "cloud-infrastructure-engineer",
-        "platform-engineer",
-        "site-reliability-engineer"
-      ],
       "verdict": "eligible",
       "fit": 60,
       "reasons": [
@@ -1236,58 +1216,12 @@
       ]
     },
     {
-      "title": "Incident Escalations Manager",
-      "company": "Ping Identity",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-incident-escalations-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: UK - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is at",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
       "title": "Backend Software Engineer",
       "company": "Northflank",
       "location": "Europe",
       "url": "https://jobicy.com/jobs/150975-backend-software-engineer-2",
       "source": "Jobicy",
       "description": "Northflank is a cutting-edge cloud platform enabling developers to build and ship highly scalable, full-stack applications faster than ever before. We are a venture-backed company, and our platform is used by tens of thousands of developers worldwide in production. We are currently looking for a backend software engineer to join our team of passionate, dedicated professionals.&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Software Engineer Supernetwork",
-      "company": "Twilio",
-      "location": "Ireland",
-      "url": "https://jobicy.com/jobs/170153-software-engineer-supernetwork",
-      "source": "Jobicy",
-      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Software Engineer (L2) Supernetwork",
-      "company": "Twilio",
-      "location": "Estonia",
-      "url": "https://jobicy.com/jobs/170137-software-engineer-l2-supernetwork-2",
-      "source": "Jobicy",
-      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
       "tags": [
         "software engineering"
       ],
@@ -1703,6 +1637,23 @@
       ]
     },
     {
+      "title": "Senior Site Reliability Engineer - Public Cloud",
+      "company": "Canonical",
+      "location": "EMEA, LATAM, Canada, USA",
+      "url": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud",
+      "source": "Jobicy",
+      "description": "We are looking for an experienced Site Reliability Engineer (SRE) to join Canonical’s public cloud team and drive the reliability and resilience of Canonical’s public cloud image delivery system and public cloud archive mirrors. Ubuntu is the most widely used operating system in the public cloud. Every hour, tens of thousands of virtual machines are&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "review",
+      "fit": 58,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
       "title": "IT Operations & Security Manager",
       "company": "Valsoft Corporation",
       "location": "Canada Only",
@@ -1731,39 +1682,51 @@
       ]
     },
     {
-      "title": "Infrastructure Engineer",
-      "company": "Bayesian Health",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/153599-infrastructure-engineer-3",
-      "source": "Jobicy",
-      "description": "In Brief We’re a rapidly growing startup on a mission to make healthcare proactive by empowering physicians, nurses, and care team members with real-time data to save lives. You will build and maintain the infrastructure for the Bayesian platform and develop CI/CD to enable other team members such as software engineers, data scientists, etc. to&hellip;",
+      "title": "Security Advisor II, Falcon Complete (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504",
+      "source": "RemoteOK",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a ",
       "tags": [
-        "devops & infrastructure"
+        "devops"
       ],
       "verdict": "review",
-      "fit": 56,
+      "fit": 52,
       "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
-      "title": "SRE - Security Engineer",
-      "company": "InfraCloud",
-      "location": "India",
-      "url": "https://himalayas.app/companies/infracloud/jobs/sre-security-engineer?utm_source=api",
-      "source": "Himalayas",
-      "description": "What is the job like? We run large k8s clusters with 1000s of nodes across many regions on cloud &amp; on-prem. Your role within the security team is to deploy, manage security tooling and promote secure practices. You will work with Platform SREs closely to deploy and manage security tools &amp; pipelines platform wide for SDLC, SBOM, SIEM, Runtime security &amp; forensic requirements. Core activities include, Shaping the scope and expertise for security practices across teams. Building security into our infrastructure, tools, services, and processes working with Platform SREs and Application",
+      "title": "IBM z/OS Systems Administrator",
+      "company": "Unisys",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482",
+      "source": "RemoteOK",
+      "description": "What success looks like in this role: Position Overview We are seeking an experienced Associate Principal Engineer, Systems Administration to provide senior-level technical leadership and hands-on support for enterprise IBM z/OS mainframe environments. This role is responsible for the administration, maintenance, troubleshooting, upgrades, and continuous improvement of business-critical mainframe infrastructure and associated software. The ideal candidate brings deep z/OS expertise, strong vendor software installation and lifecycle management experience, and the ability to independently resolv",
       "tags": [
-        "security-engineer",
-        "site-reliability-engineer",
-        "devsecops-engineer",
-        "platform-security-engineer",
-        "cloud-security-engineer"
+        "devops"
       ],
       "verdict": "review",
-      "fit": 56,
+      "fit": 52,
       "reasons": [
-        "location unconfirmed — verify it's open to Africa"
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Associate Systems Admin",
+      "company": "Unisys",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
+      "source": "RemoteOK",
+      "description": "What success looks like in this role: Systems Administration Familiarity : Gain familiarity with systems administration concepts, practices, and methodologies. Standard Duties : Perform standard systems administration duties with guidance, including: Performing daily administrative tasks such as device configuration and troubleshooting. Responding to issues and client requests. Evaluating client hardware requests for compliance, conformity, applicability, performance, and cost-effectiveness. Researching and analyzing systems issues. Assisting in the development, implementation, and documentati",
+      "tags": [
+        "devops"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -1892,35 +1855,31 @@
       ]
     },
     {
-      "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
-      "source": "RemoteOK",
-      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a ",
-      "tags": [
-        "programming"
-      ],
+      "title": "Machine Learning Platform Engineer",
+      "company": "Reddit",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Who We Are: The Machine Learning Platform team at Reddit is a high-impact team that owns the infrastructure ",
+      "tags": [],
       "verdict": "review",
       "fit": 52,
       "reasons": [
-        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
-      "title": "Customer Engineering Manager",
-      "company": "BrowserStack",
-      "location": "Asia",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-engineering-manager-browserstack-1139337",
-      "source": "RemoteOK",
-      "description": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing instant access to 35,000+ real devices and browsers. With over 1,200 employees and a remote-first approach, BrowserStack operates at the intersection of scale, reliability, and innovation. Its suite of produ",
-      "tags": [
-        "devops"
-      ],
+      "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
+      "company": "CrowdStrike",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: USA - Remote, CA As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're",
+      "tags": [],
       "verdict": "review",
       "fit": 52,
       "reasons": [
-        "location unconfirmed — verify it's open to Africa"
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -1994,6 +1953,22 @@
       ]
     },
     {
+      "title": "Infrastructure Engineer",
+      "company": "Airtm",
+      "location": "LATAM",
+      "url": "https://jobicy.com/jobs/171168-infrastructure-engineer-7",
+      "source": "Jobicy",
+      "description": "This role is open for LATAM based candidates About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, accessing&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Latam-tagged — verify it's open to Africa first"
+      ]
+    },
+    {
       "title": "Solutions Engineer (DACH)",
       "company": "infisical",
       "location": "Germany, UK",
@@ -2026,23 +2001,6 @@
       ]
     },
     {
-      "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
-      "company": "NVIDIA",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
-      "source": "RemoteOK",
-      "description": "We are looking for a Senior Software Engineer to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficiently. What You Will Be Doing: Maintain and develop Kubernetes operators and our Container Storage Interface (CSI) plugin. D",
-      "tags": [
-        "programming"
-      ],
-      "verdict": "review",
-      "fit": 50,
-      "reasons": [
-        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
       "title": "Commercial Account Executive, Benelux",
       "company": "GitLab",
       "location": "Netherlands",
@@ -2056,6 +2014,74 @@
       "fit": 48,
       "reasons": [
         "Netherlands-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Senior Incident Response Technical Program Manager",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506",
+      "source": "RemoteOK",
+      "description": "NVIDIA's Vulnerability Operations (VulnOps) team is searching for a passionate and innovative Principal Technical Program Manager to advance our product incident response program. In this role, you will manage security incidents and vulnerability remediation across NVIDIA's broad product range. You will collaborate with top engineering teams and engage with groundbreaking technology driving the future of computing. If you are motivated by the challenge of upholding the highest security standards, this role suits you! What you'll be doing: Own product security incidents from receipt through rem",
+      "tags": [
+        "devops"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Sr. Intel Public Relations Specialist (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
+      "source": "RemoteOK",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a ",
+      "tags": [
+        "devops"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Security Engineer",
+      "company": "Think Ahead",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+      "source": "RemoteOK",
+      "description": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to speak up, make change, and drive the culture at AHEAD.Â Â We are an equal opportunity employer,Â andÂ do not discriminateÂ based onÂ an individual's race, national origin, color, gender, gender identi",
+      "tags": [
+        "devops"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Linux Security Engineer",
+      "company": "eBay",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
+      "source": "RemoteOK",
+      "description": "At eBay, we're more than a global ecommerce leader â weâre changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. Weâre committed to pushing boundaries and leaving our mark as we reinvent the future of ecommerce for enthusiasts. Our customers are our compass, authenticity thrives, bold ideas are welcome, and everyone can bring their unique selves to work â every day. We're in this together, sustaining the future of our customers, our company, and our planet. Join a team of passionate thinkers, innovato",
+      "tags": [
+        "devops"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
     {
@@ -2110,19 +2136,32 @@
       ]
     },
     {
-      "title": "Senior Cybersecurity Engineer, Incident Commander",
-      "company": "NVIDIA",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
-      "source": "RemoteOK",
-      "description": "NVIDIA is seeking a senior technical leader to command complex, high-impact security incidents across corporate, cloud, product, and AI environments. As part of the Cyber Defense &amp; Response team, you will align responders and partner teams, guide evidence-based decisions, and drive response from escalation through recovery. This senior individual-contributor role shapes how NVIDIA detects, investigates, and contains major incidents. Youâll mentor responders and turn incident findings into engineered improvements to telemetry, detection coverage, forensic pipelines, containment and recove",
-      "tags": [
-        "devops"
-      ],
+      "title": "Senior Machine Learning Platform Engineer",
+      "company": "Reddit",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Who We Are: The Machine Learning Platform team at Reddit is a high-impact team that owns the infrastructure ",
+      "tags": [],
       "verdict": "review",
       "fit": 46,
       "reasons": [
-        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Network Engineer - 3rd Shift",
+      "company": "Vultr",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has g",
+      "tags": [],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2217,17 +2256,19 @@
       ]
     },
     {
-      "title": "Senior Security Engineer, Offensive Security",
-      "company": "Dropbox",
-      "location": "North America Only",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-security-engineer-offensive-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - Mexico URL: https://jobs.dropbox.com Role Description As a Senior Offensive Security Engineer within Dropbox Security, you will investigate how attackers could compromise our products and infrastructure, including AI-enabled applications and agentic systems. You will help identify meaningful attack paths and improve the controls intended to prevent, detect or contain them. This is a hands-on offensive security and threat research role with broad scope and meaningful impact. You will independently define and lead complex investigations and multi-phase red team exercises, ",
-      "tags": [],
+      "title": "Senior DevOps Engineering Manager",
+      "company": "BetterHelp",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171202-senior-devops-engineering-manager",
+      "source": "Jobicy",
+      "description": "Who are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the globe. Our network of over 30,000&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
       "verdict": "review",
       "fit": 46,
       "reasons": [
-        "North america-tagged — verify it's open to Africa first",
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2283,23 +2324,6 @@
       ]
     },
     {
-      "title": "Lead Full Stack Engineer",
-      "company": "Aker Systems",
-      "location": "UK",
-      "url": "https://jobicy.com/jobs/170154-lead-full-stack-engineer",
-      "source": "Jobicy",
-      "description": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the enterprise. Our proprietary technology solutions drive performance and reduce costs while helping our clients to&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 46,
-      "reasons": [
-        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
       "title": "Customer Success Architect, Japan",
       "company": "GitLab",
       "location": "Japan",
@@ -2313,23 +2337,6 @@
       "fit": 42,
       "reasons": [
         "Africa-friendly employer (Gitlab) — role location unconfirmed",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Solutions Architect - ESP",
-      "company": "GitLab",
-      "location": "Spain",
-      "url": "https://jobicy.com/jobs/170172-solutions-architect-esp",
-      "source": "Jobicy",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
-      "tags": [
-        "sales"
-      ],
-      "verdict": "review",
-      "fit": 42,
-      "reasons": [
-        "Spain-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2359,6 +2366,22 @@
       "fit": 40,
       "reasons": [
         "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Operations Analyst",
+      "company": "Caylent",
+      "location": "Argentina",
+      "url": "https://jobicy.com/jobs/171400-operations-analyst-5",
+      "source": "Jobicy",
+      "description": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s Claude platform to help customers modernize their technology, build intelligent products, and&hellip;",
+      "tags": [
+        "product & operations"
+      ],
+      "verdict": "review",
+      "fit": 40,
+      "reasons": [
+        "Argentina-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -2507,17 +2530,31 @@
       ]
     },
     {
-      "title": "Cyber Defense Engineer",
-      "company": "BeyondTrust",
-      "location": "North America Only",
-      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-cyber-defense-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "title": "CrowdStrike Next-Gen SIEM Associate Consultant (Remote)",
+      "company": "CrowdStrike",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote United States | Remote Canada BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself. The Role BeyondTrust is a global leader in privileged access management. Our products provide remote access and privileged control ca",
+      "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're pro",
       "tags": [],
       "verdict": "review",
       "fit": 36,
       "reasons": [
-        "North america-tagged — verify it's open to Africa first"
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Technical Trainer",
+      "company": "Ping Identity",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is a",
+      "tags": [],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -2703,6 +2740,38 @@
       ]
     },
     {
+      "title": "Federal Business Development Representative",
+      "company": "Chainguard",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171388-federal-business-development-representative",
+      "source": "Jobicy",
+      "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI,&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "1209 - Technical Business Analyst",
+      "company": "GoFasti",
+      "location": "LATAM",
+      "url": "https://jobicy.com/jobs/171378-1209-technical-business-analyst",
+      "source": "Jobicy",
+      "description": "We Make Remote Work Remarkable • TopTalent from LatAm Hello! We are GoFasti, a Talent-as-a-Service. GoFasti bridges the gap between world-class developers and designers from LatAm and first-class companies around the globe. We need an English-fluent Technical Business Analyst, based in Latin America, available to work remotely. We are looking for someone with exceptional communication&hellip;",
+      "tags": [
+        "product & operations"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Latam-tagged — verify it's open to Africa first"
+      ]
+    },
+    {
       "title": "Sales Engineer, Strategic/Key Accounts",
       "company": "Sonatype",
       "location": "USA",
@@ -2815,134 +2884,6 @@
       ]
     },
     {
-      "title": "LLM Engineer — Post-Training (Remote - Turkey)",
-      "company": "EverAI",
-      "location": "Türkiye",
-      "url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "location unconfirmed — verify it's open to Africa"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Serbia)",
-      "company": "EverAI",
-      "location": "Serbia",
-      "url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "location unconfirmed — verify it's open to Africa"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Ireland)",
-      "company": "EverAI",
-      "location": "Ireland",
-      "url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "location unconfirmed — verify it's open to Africa"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Czech Republic)",
-      "company": "EverAI",
-      "location": "Czechia",
-      "url": "https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "location unconfirmed — verify it's open to Africa"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Romania)",
-      "company": "EverAI",
-      "location": "Romania",
-      "url": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Romania-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Greece)",
-      "company": "EverAI",
-      "location": "Greece",
-      "url": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "location unconfirmed — verify it's open to Africa"
-      ]
-    },
-    {
-      "title": "LLM Engineer — Post-Training (Remote - Ukraine)",
-      "company": "EverAI",
-      "location": "Ukraine",
-      "url": "https://jobicy.com/jobs/170250-llm-engineer-post-training-remote-ukraine",
-      "source": "Jobicy",
-      "description": "Our Vision &amp; Products EverAI — Building the Future of AI Companionship One of the Top Largest &amp; Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI, we’re shaping what it means to connect with AI. With 60 million users and&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Security Engineer (Detection & Response)",
-      "company": "Headway.co",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/170175-security-engineer-detection-response-2",
-      "source": "Jobicy",
-      "description": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to care: insurance. The admin work&hellip;",
-      "tags": [
-        "cybersecurity"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
       "title": "[CONTRACT] Finance Systems Specialist/Lead (Pigment)",
       "company": "Docker",
       "location": "USA Only",
@@ -3005,17 +2946,62 @@
       ]
     },
     {
-      "title": "Senior Manager, Data Engineering",
-      "company": "TTEC Digital",
+      "title": "Senior Production Engineer, Object Store - DGX Cloud",
+      "company": "NVIDIA",
       "location": "USA Only",
-      "url": "https://weworkremotely.com/remote-jobs/ttec-digital-senior-manager-data-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "WeWorkRemotely",
-      "description": "Headquarters: Austin, TX At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive. We are seeking a hands-on, client-facing Senior Manager of Data Engineering to lead architecture and delivery of enterprise data platforms and analytics solutions, with responsibilities centered on Microsoft Azure and the Microsoft data and AI ecosystem. This leader combines strong data architecture and modeling expertise with cloud enginee",
+      "description": "Headquarters: US, CA, Santa Clara NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive envi",
       "tags": [],
       "verdict": "review",
       "fit": 30,
       "reasons": [
         "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Distributed Software Engineer, Golang - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: US, CA, Santa Clara NVIDIA is seeking a Senior Software Engineer to help us develop distributed storage services for AI/ML. In this role you will work closely with the broader NVIDIA team to design and build a reliable, scalable, and efficient storage-as-a-service tailored to AI applications that can be deployed anywhere and scale without limitations. This service supports the whole NVIDIA critical business from graphics drivers to autonomous vehicles to deep learning frameworks. To achieve this goal, we are looking for an engineer with a deep understanding of distributed systems",
+      "tags": [],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Systems Engineer -- Agentic AI",
+      "company": "NVIDIA",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: US, TX, Austin Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which GPUs serve as the brains of computers, robots, and self-driving cars that can understand and interact with the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. &nbsp; NVIDIA is hiring a Senior Software Architect in the Agent Harness &amp; Runtime Engineering team to build foundational systems for the next generation of agentic AI. Our team works at the intersection of AI and systems engineering, tackling c",
+      "tags": [],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Incident Response Senior Consultant",
+      "company": "CrowdStrike",
+      "location": "Asia Only",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Singapore - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We'",
+      "tags": [],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "location unconfirmed — verify it's open to Africa",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -3072,6 +3058,74 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: Remote, United States At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS platform simplifies contractor onboarding, credentialing, and compliance while providing powerful analytics and insights. Beyond software, we offer expert support, training, and consulting so our clients can operate with confidence. Together, we’re making workplaces safer every day. Veriforce is seeking a Senior Data Scientist to own the delivery of high-impact ",
       "tags": [],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Technical Recruiter (Global)",
+      "company": "BJAK",
+      "location": "China",
+      "url": "https://jobicy.com/jobs/171423-senior-technical-recruiter-global-2",
+      "source": "Jobicy",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform&hellip;",
+      "tags": [
+        "hr & recruiting"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "location unconfirmed — verify it's open to Africa",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Data Engineer",
+      "company": "Nearform",
+      "location": "Poland",
+      "url": "https://jobicy.com/jobs/171414-senior-data-engineer-17",
+      "source": "Jobicy",
+      "description": "This is a remote contract opportunity for those based in Poland. About NearformNearform is an independent team of data &amp; AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. In these ways, we partner with ambitious&hellip;",
+      "tags": [
+        "data science & analytics"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Poland-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Developer Outreach Lead - Bay Area",
+      "company": "Chainguard",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171383-developer-outreach-lead-bay-area-2",
+      "source": "Jobicy",
+      "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI,&hellip;",
+      "tags": [
+        "marketing & sales"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Cloud Security Engineer",
+      "company": "BetterHelp",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171200-senior-cloud-security-engineer-2",
+      "source": "Jobicy",
+      "description": "Who are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the globe. Our network of over 30,000&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
       "verdict": "review",
       "fit": 30,
       "reasons": [
@@ -3233,23 +3287,6 @@
       ]
     },
     {
-      "title": "Senior Data Engineer",
-      "company": "Mom&#8217;s Meals",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/170096-senior-data-engineer-14",
-      "source": "Jobicy",
-      "description": "The Senior Data Engineer is responsible for complex design, development, deployment, operational support, technical communication, mentoring, and continuous improvement across Mom’s Meals data and integration platforms. This role works independently on complex assignments and provides guidance to junior and mid-level engineers. The Senior Data Engineer may operate broadly across Databricks, dbt Cloud, Power BI, Azure&hellip;",
-      "tags": [
-        "data science & analytics"
-      ],
-      "verdict": "review",
-      "fit": 30,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
       "title": "Principal Software Engineer Cloud Networking",
       "company": "Vultr",
       "location": "US Only",
@@ -3274,54 +3311,6 @@
       "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, in",
       "tags": [
         "devops"
-      ],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Staff-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Sr. Director, Technical Program Management - AI Systems (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352",
-      "source": "RemoteOK",
-      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a ",
-      "tags": [
-        "devops"
-      ],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Director-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Staff Engineer / Tech Lead- HazardHub",
-      "company": "Guidewire",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
-      "source": "RemoteOK",
-      "description": "Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&amp;C insurance industryâs most comprehensive API for property risk data, casualty risk data, and hazard risk scoring. Youâll bring deep expertise in designing, architecting, building, and maintaining geospatial APIs and their surrounding ecosystem, and youâll be recognized across the organization as a subject matter expert in this space. Youâll work at the intersection of engineering, product, GIS, data science, and the business, bringing departments together and keeping ",
-      "tags": [
-        "devops"
-      ],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Staff-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
-      "company": "GitLab",
-      "location": "North America",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
-      "source": "RemoteOK",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, in",
-      "tags": [
-        "programming"
       ],
       "verdict": "blocked",
       "fit": 0,
@@ -3806,13 +3795,63 @@
       ]
     },
     {
-      "title": "GTM Solutions Management Director",
-      "company": "Ping Identity",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-gtm-solutions-management-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is a",
-      "tags": [],
+      "title": "Staff Data Engineer",
+      "company": "BetterHelp",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171465-staff-data-engineer-7",
+      "source": "Jobicy",
+      "description": "Who are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the globe. Our network of over 30,000&hellip;",
+      "tags": [
+        "data science & analytics"
+      ],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Staff-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Regional Sales Director - West",
+      "company": "Sumo Logic",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171462-regional-sales-director-west",
+      "source": "Jobicy",
+      "description": "The Sumo Logic Sales team is seeking an outstanding leader with a track record of building and growing revenues in the enterprise space. This is a key role within the organization, with a charter of growing revenues through mentoring and guiding a seasoned group of enterprise sales professionals within an assigned geography. What you will&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Director-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Senior Staff Software Engineer",
+      "company": "Cision",
+      "location": "Bulgaria, Hungary",
+      "url": "https://jobicy.com/jobs/171401-senior-staff-software-engineer-2",
+      "source": "Jobicy",
+      "description": "At Cision, we believe in empowering every individual to make an impact. Here, your voice is heard, your ideas are valued, and your unique perspective fuels our collective success. As part of our global team, you'll thrive in an environment that champions curiosity, collaboration, and innovation, all while making meaningful contributions to the brands we&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Staff-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Engineering Director - Commercial Systems",
+      "company": "Canonical",
+      "location": "EMEA",
+      "url": "https://jobicy.com/jobs/171305-engineering-director-commercial-systems-2",
+      "source": "Jobicy",
+      "description": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many&hellip;",
+      "tags": [
+        "software engineering"
+      ],
       "verdict": "blocked",
       "fit": 0,
       "reasons": [
