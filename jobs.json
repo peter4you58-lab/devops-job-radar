@@ -1,45 +1,13 @@
 {
-  "generated": "2026-12-26 12:02 UTC",
-  "count": 246,
+  "generated": "2026-12-27 12:17 UTC",
+  "count": 244,
   "summary": {
-    "scanned": 252,
-    "eligible": 99,
-    "review": 107,
-    "blocked": 46
+    "scanned": 244,
+    "eligible": 88,
+    "review": 116,
+    "blocked": 40
   },
   "jobs": [
-    {
-      "title": "DevOps Engineer (Remote Opportunity)",
-      "company": "Mind Computing",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
-      "source": "RemoteOK",
-      "description": "Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable, secure, and reliable cloud infrastructure within Amazon Web Services (AWS). This role will focus on infrastructure automation, infrastructure-as-code (IaC), CI/CD pipelines, cloud security, and operational efficiency. The DevOps Engineer will collaborate closely with development and engineering teams to support the deployment and operation of cloud-based applications across multiple environments. Th",
-      "tags": [
-        "devops"
-      ],
-      "verdict": "eligible",
-      "fit": 74,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "AWS Developer (Remote Opportunity)",
-      "company": "Mind Computing",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
-      "source": "RemoteOK",
-      "description": "Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing, developing, and implementing scalable, secure, and high-performance cloud-based applications using Amazon Web Services (AWS). This individual will bring strong expertise in AWS services, application development, cloud architecture, and DevOps practices. The AWS Developer will collaborate with cross-functional teams to build cloud-native solutions, develop application integrations, and optimize cloud envir",
-      "tags": [
-        "devops"
-      ],
-      "verdict": "eligible",
-      "fit": 70,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
     {
       "title": "Senior React Full-stack Developer",
       "company": "Lemon.io",
@@ -89,22 +57,6 @@
       "reasons": [
         "explicitly open to Africa/Nigeria",
         "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Pega Developer (Remote Opportunity)",
-      "company": "Mind Computing",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
-      "source": "RemoteOK",
-      "description": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process management, and enterprise application integrations. The Pega Developer will work closely with solution architects, Business Analysts, and cross-functional teams to deliver secure, scalable, and high-quality solutions within an Agile SAFe environment. The candidate must reside within the continental US. Responsibilities: Design, develop, and maintain enterprise ap",
-      "tags": [
-        "devops"
-      ],
-      "verdict": "eligible",
-      "fit": 66,
-      "reasons": [
-        "remote — anywhere / global"
       ]
     },
     {
@@ -598,20 +550,6 @@
       "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "WeWorkRemotely",
       "description": "Headquarters: California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling demos, and guide customers through the journey from discovery to successful adoption. You'll act as a trusted advisor, bridging business goals with technical solutions, and play a key role in winning new business and expanding existing ",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 54,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Enterprise Sales Engineer - Germany",
-      "company": "Datadog",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-germany?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Germany, Remote As an Enterprise Sales Engineer, you will provide technical expertise through sales presentations, product demonstrations, and supporting technical evaluations (POVs). Sales Engineers help qualify and close opportunities with customers and partners and have a voice with the product team to help prioritize features based on input from customers, competitors, and partners. What You’ll Do: Partner with the Sales team to articulate the overall Datadog value proposition, vision and strategy to customers Own technical engagement with customers during the trial phase. Co",
       "tags": [],
       "verdict": "eligible",
       "fit": 54,
@@ -1133,98 +1071,12 @@
       ]
     },
     {
-      "title": "Professional Services Engagement Manager",
-      "company": "Ping Identity",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-professional-services-engagement-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: UK - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is at",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Enterprise Sales Executive, SLED",
-      "company": "Keeper Security",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive-sled?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote, US Keeper is hiring a driven Enterprise Sales Executive, SLED, to join our high-producing B2B sales division. This role will drive new logo growth across state, local government, and education accounts within an assigned geography. This can be a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of t",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Enterprise Sales Executive, EMEA",
-      "company": "Keeper Security",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-enterprise-sales-executive-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote, Ireland Description Keeper is hiring a driven Enterprise Sales Executive to join our high producing EMEA B2B sales division. Qualified candidates must permanently reside in Ireland. This is a hybrid position for those living within a commutable distance to our Cork, Ireland office, or fully remote for those living outside a commutable distance. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations, globally. Keeper is published in 23 languages and is sold in over 150 countries. Join one of the fastest-growing cybersecurity compani",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Manager, CyberSecurity Risk Management",
-      "company": "Rubrik Job Board",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-manager-cybersecurity-risk-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote &nbsp; About the team: The Information Security organization advances the overall state of security at Rubrik through critical initiatives and coordination of large security projects. Information Security builds technologies, tools, and processes to better enable teams at Rubrik to develop secure software and protect data and systems with appropriate security controls. Information Security also develops systems to monitor and respond to attacks against our assets, provides awareness education to teams on security best practices for data protection, and ensures data governa",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
       "title": "Senior Sales Engineer - SoCal",
       "company": "Datadog",
       "location": "Anywhere in the World",
       "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-socal?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "source": "WeWorkRemotely",
       "description": "Headquarters: California, USA, Remote As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities. This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help drive successful outcomes across enterprise accounts. At Datadog, we place value in our office culture - the relationships and collaboration it builds and the cr",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 48,
-      "reasons": [
-        "remote — anywhere / global",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Senior Security Sales Engineer",
-      "company": "Datadog",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/datadog-senior-security-sales-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities. This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help drive successful outcomes across enterprise accounts. What You’ll Do: Own the sales process",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 48,
-      "reasons": [
-        "remote — anywhere / global",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Senior Security Sales Engineer",
-      "company": "Datadog",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/datadog-senior-security-sales-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities. This role goes beyond delivering demos - you’ll own the evaluation experience end-to-end, influence key stakeholders, and help drive successful outcomes across enterprise accounts. What You’ll Do: Own the sales process in partnership with A",
       "tags": [],
       "verdict": "eligible",
       "fit": 48,
@@ -1564,21 +1416,6 @@
       ]
     },
     {
-      "title": "Senior Software Engineer, Enterprise Platform",
-      "company": "Discord",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/discord-senior-software-engineer-enterprise-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: San Francisco Bay Area or Remote (West Coast) Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. Discord's Enterprise Technology org is building a software engineering discipline from the ground up, and this is one of its first engineering hires. The Enterprise Platf",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 44,
-      "reasons": [
-        "remote — anywhere / global",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
       "title": "Senior Site Reliability Engineer - Public Cloud",
       "company": "Canonical",
       "location": "EMEA, LATAM, Canada, USA",
@@ -1621,6 +1458,54 @@
       "fit": 56,
       "reasons": [
         "Europe-tagged — verify it's open to Africa first"
+      ]
+    },
+    {
+      "title": "Professional Services Associate Project Manager (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
+      "source": "RemoteOK",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a ",
+      "tags": [
+        "devops"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+      "source": "RemoteOK",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a ",
+      "tags": [
+        "devops"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Program Manager, Customer Data & AI Enablement",
+      "company": "Thomson Reuters",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
+      "source": "RemoteOK",
+      "description": "Job Description: The Program Manager, Customer Data &amp; AI Enablement will focus on marketing technology, marketing automation and marketing operations strategy, planning, development and support to enhance customer experience and drive business growth. Key Responsibilities: Program leadership: Owning a roadmap of the customer data and audience strategy products end to end - intake, ranking against business criteria, owner assignment and status reporting to senior leadersÂ Facilitation and decision capture: Leading cross-functional collaboration (data engineering, audience strategy, analytic",
+      "tags": [
+        "devops"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Canada-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -1911,6 +1796,54 @@
       ]
     },
     {
+      "title": "DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)",
+      "company": "Smartsheet",
+      "location": "Bulgaria",
+      "url": "https://jobicy.com/jobs/171867-devops-engineer-edge-and-developer-experience-remote-eligible-in-bulgaria-2",
+      "source": "Jobicy",
+      "description": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "location unconfirmed — verify it's open to Africa"
+      ]
+    },
+    {
+      "title": "Security Solutions Engineer",
+      "company": "Nebius",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/171816-security-solutions-engineer-4",
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Europe-tagged — verify it's open to Africa first"
+      ]
+    },
+    {
+      "title": "Solutions Engineer",
+      "company": "infisical",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171812-solutions-engineer-9",
+      "source": "Jobicy",
+      "description": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, certificates, and more. We’ve raised ~$60M from Y Combinator, Google, and Elad Gil, and our customers include Hugging Face,&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
       "title": "Infrastructure Engineer",
       "company": "Airtm",
       "location": "LATAM",
@@ -1924,38 +1857,6 @@
       "fit": 52,
       "reasons": [
         "Latam-tagged — verify it's open to Africa first"
-      ]
-    },
-    {
-      "title": "Solutions Engineer (DACH)",
-      "company": "infisical",
-      "location": "Germany, UK",
-      "url": "https://jobicy.com/jobs/170386-solutions-engineer-dach",
-      "source": "Jobicy",
-      "description": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, certificates, and more. We’ve raised ~$60M from Y Combinator, Google, and Elad Gil, and our customers include Hugging Face,&hellip;",
-      "tags": [
-        "technical support"
-      ],
-      "verdict": "review",
-      "fit": 52,
-      "reasons": [
-        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Solutions Engineer (ANZ)",
-      "company": "infisical",
-      "location": "Australia",
-      "url": "https://jobicy.com/jobs/170383-solutions-engineer-anz",
-      "source": "Jobicy",
-      "description": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, certificates, and more. We’ve raised ~$60M from Y Combinator, Google, and Elad Gil, and our customers include Hugging Face,&hellip;",
-      "tags": [
-        "technical support"
-      ],
-      "verdict": "review",
-      "fit": 52,
-      "reasons": [
-        "Australia-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -1991,19 +1892,20 @@
       ]
     },
     {
-      "title": "Commercial Account Executive, Benelux",
-      "company": "GitLab",
-      "location": "Netherlands",
-      "url": "https://jobicy.com/jobs/170399-commercial-account-executive-benelux-3",
-      "source": "Jobicy",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
+      "title": "Senior Marketing Orchestration Manager",
+      "company": "Ping Identity",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
+      "source": "RemoteOK",
+      "description": "About Ping Identity:Â At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.Â Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.Â While protecting digital identities is at the core of our technology, protecting i",
       "tags": [
-        "sales"
+        "devops"
       ],
       "verdict": "review",
-      "fit": 48,
+      "fit": 46,
       "reasons": [
-        "Netherlands-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
     {
@@ -2263,6 +2165,23 @@
       ]
     },
     {
+      "title": "Senior Fullstack Engineer",
+      "company": "Nebius",
+      "location": "Europe, Israel",
+      "url": "https://jobicy.com/jobs/171819-senior-fullstack-engineer-7",
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Europe-tagged — verify it's open to Africa first",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
       "title": "Sr Data Platform Engineer",
       "company": "Dataiku",
       "location": "France, Spain, UK",
@@ -2348,36 +2267,19 @@
       ]
     },
     {
-      "title": "Senior Site Reliability Engineer II, Infrastructure (AI Native)",
-      "company": "Life360",
-      "location": "Canada, USA",
-      "url": "https://jobicy.com/jobs/170723-senior-site-reliability-engineer-ii-infrastructure-ai-native",
+      "title": "Senior Solutions Architect, LATAM Public Sector",
+      "company": "GitLab",
+      "location": "Brazil",
+      "url": "https://jobicy.com/jobs/171996-senior-solutions-architect-latam-public-sector",
       "source": "Jobicy",
-      "description": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver reports, and crash detection with emergency dispatch.&hellip;",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into&hellip;",
       "tags": [
-        "devops & infrastructure"
+        "sales"
       ],
       "verdict": "review",
-      "fit": 46,
+      "fit": 42,
       "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Manager / Sr. Manager, Technical Operations",
-      "company": "Spark Advisors",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/170368-manager-sr-manager-technical-operations",
-      "source": "Jobicy",
-      "description": "About Spark Advisors We're building healthcare tech for a system that desperately needs it. Each year, millions of Americans deal with confusing changes to their Medicare plans that impact their prescriptions, access to care, and pocketbooks. These aren’t just inconveniences – they are potentially life-altering changes that leave seniors medically and financially vulnerable. Independent Medicare&hellip;",
-      "tags": [
-        "devops & infrastructure"
-      ],
-      "verdict": "review",
-      "fit": 46,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "Brazil-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2545,6 +2447,20 @@
         "healthcare",
         "insurance"
       ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Sales Account Manager 2",
+      "company": "Red Hat",
+      "location": "USA Only",
+      "url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "source": "WeWorkRemotely",
+      "description": "Headquarters: Remote US NC About the job: The Red Hat Sales team is looking for a Commercial Account Executive to join us in North Carolina. You will be responsible for new account development &amp; expanding existing accounts within an established territory. The individual will be responsible for both renewal business and net new growth within the territory, and will represent Red Hat's entire portfolio. What you will do: Sell the complete Red Hat’s portfolio of solutions within assigned accounts Promote the Red Hat’s value proposition to prospective customers within a highly competitive mark",
+      "tags": [],
       "verdict": "review",
       "fit": 36,
       "reasons": [
@@ -2762,6 +2678,70 @@
       ]
     },
     {
+      "title": "Cybersecurity Engineer",
+      "company": "Fever",
+      "location": "Spain",
+      "url": "https://jobicy.com/jobs/172088-cybersecurity-engineer-4",
+      "source": "Jobicy",
+      "description": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Spain-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Business Analyst (Mexico Based) - Global Services Company",
+      "company": "Truelogic",
+      "location": "Mexico",
+      "url": "https://jobicy.com/jobs/172055-business-analyst-mexico-based-global-services-company-2",
+      "source": "Jobicy",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based&hellip;",
+      "tags": [
+        "product & operations"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Mexico-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Public Sector Account Executive - Civilian",
+      "company": "Chainguard",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/172013-public-sector-account-executive-civilian-2",
+      "source": "Jobicy",
+      "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI,&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
+      "title": "Engineering Manager",
+      "company": "Vantage",
+      "location": "Canada",
+      "url": "https://jobicy.com/jobs/171873-engineering-manager-22",
+      "source": "Jobicy",
+      "description": "About the Role As an Engineering Manager, you will lead a team of talented engineers to build, scale, and operate high-quality software systems that deliver meaningful value to customers and the business. You’ll be responsible for creating an environment where engineers can do their best work—balancing execution, technical excellence, and long-term sustainability. This role sits&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "review",
+      "fit": 36,
+      "reasons": [
+        "Canada-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+      ]
+    },
+    {
       "title": "FDE",
       "company": "Tailscale",
       "location": "UK",
@@ -2906,35 +2886,21 @@
       ]
     },
     {
-      "title": "Enterprise Account Executive, UK",
-      "company": "Chainguard",
-      "location": "UK",
-      "url": "https://jobicy.com/jobs/170787-enterprise-account-executive-uk-5",
-      "source": "Jobicy",
-      "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI,&hellip;",
+      "title": "Desarrollador Cobol - Mainframe",
+      "company": "NTT DATA",
+      "location": "Colombia",
+      "url": "https://himalayas.app/companies/nttdata/jobs/desarrollador-cobol-mainframe?utm_source=api",
+      "source": "Himalayas",
+      "description": "En NTT DATA promovemos una cultura diversa e inclusiva, por lo tanto invitamos a cualquier persona a participar en este proceso de selección. En NTT DATA seguimos fortaleciendo nuestro equipo de tecnología para acompañar proyectos de transformación digital y soluciones de alto impacto. Esta oportunidad está orientada a profesionales en Ingeniería de Sistemas o carreras afines, con conocimientos en entornos Mainframe, desarrollo COBOL y operación de procesos Batch y Online. Buscamos personas interesadas en apoyar iniciativas del sector financiero, con conocimiento de los circuitos de desarrollo",
       "tags": [
-        "sales"
+        "cobol-developer",
+        "mainframe-developer",
+        "software-developer"
       ],
       "verdict": "review",
       "fit": 36,
       "reasons": [
-        "Uk-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Scrum Master",
-      "company": "Lingaro",
-      "location": "Mexico",
-      "url": "https://jobicy.com/jobs/170434-scrum-master-2",
-      "source": "Jobicy",
-      "description": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds,&hellip;",
-      "tags": [
-        "project & program management"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Mexico-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
+        "location unconfirmed — verify it's open to Africa"
       ]
     },
     {
@@ -3120,6 +3086,57 @@
       ]
     },
     {
+      "title": "Senior Solution Engineer (Presales) - Atlassian Ecosystem",
+      "company": "Appfire",
+      "location": "Bulgaria",
+      "url": "https://jobicy.com/jobs/171962-senior-solution-engineer-presales-atlassian-ecosystem",
+      "source": "Jobicy",
+      "description": "At Appfire, we believe that great work happens when people get to choose how they work. After 20 years of creating software that empowers teams to break silos and collaborate seamlessly, we've learned that one size does not fit all. We’re a team of 700+ employees, working remotely across 28 countries. Our flagship products include:&hellip;",
+      "tags": [
+        "sales"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "location unconfirmed — verify it's open to Africa",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Sales Operations Analyst",
+      "company": "Sonatype",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171872-senior-sales-operations-analyst-3",
+      "source": "Jobicy",
+      "description": "Sonatype is the company helping enterprises build with confidence in the AI era. Trusted by thousands of enterprises and millions of developers, Sonatype gives organizations the intelligence and automated governance to manage the open source, AI-generated, and third-party components that power modern software. As the steward of Maven Central and the company behind Nexus Repository,&hellip;",
+      "tags": [
+        "product & operations"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Cloud Security Engineer",
+      "company": "Wellth",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171805-senior-cloud-security-engineer-3",
+      "source": "Jobicy",
+      "description": "Wellth is a pioneering digital health company. Wellth is a fast-growing, growth-stage digital health company headquartered in Los Angeles. Our mission is to motivate people living with chronic conditions to make healthier choices, every single day. We use behavioral economics, habit science and technology to motivate lasting behavior change in some of the highest need&hellip;",
+      "tags": [
+        "cybersecurity"
+      ],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
       "title": "Senior Technical Recruiter (Global)",
       "company": "BJAK",
       "location": "China",
@@ -3273,37 +3290,19 @@
       ]
     },
     {
-      "title": "Salesforce Technical Lead Engineer",
-      "company": "Tekion",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/170731-salesforce-technical-lead-engineer",
-      "source": "Jobicy",
-      "description": "About Tekion: Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC)&hellip;",
+      "title": "Director, Federal PPS & Partner Delivery (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
+      "source": "RemoteOK",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a ",
       "tags": [
-        "software engineering"
+        "devops"
       ],
-      "verdict": "review",
-      "fit": 30,
+      "verdict": "blocked",
+      "fit": 0,
       "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "Senior Software Engineer (AMS)",
-      "company": "Teamworks",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/163651-senior-software-engineer-ams",
-      "source": "Jobicy",
-      "description": "We're hiring a Senior Backend Engineer to tackle some of the toughest performance and scalability challenges in our Athlete Management System (AMS), owning the work from initial investigation through production. I'm Charbel Al Batal, Director, Engineering at Teamworks. AMS supports elite sports and military organizations around the world and runs on a Java application with&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 30,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
-        "senior title — a stretch at ~4 yrs, but go for it"
+        "Director-level — usually 5–10+ yrs, you have ~4"
       ]
     },
     {
@@ -3745,48 +3744,6 @@
       ]
     },
     {
-      "title": "Principal Technical Account Manager",
-      "company": "Ping Identity",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-principal-technical-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is a",
-      "tags": [],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Principal-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Principal Platform Security Engineer",
-      "company": "Upstart",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-principal-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using mo",
-      "tags": [],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Principal-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Principal Software Engineer, Data Lakes",
-      "company": "Fivetran",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/fivetran-principal-software-engineer-data-lakes?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote, Germany, EMEA From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, we’re deliv",
-      "tags": [],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Principal-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
       "title": "VP of Engineering",
       "company": "Atomic",
       "location": "USA",
@@ -3875,6 +3832,38 @@
       "description": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many&hellip;",
       "tags": [
         "software engineering"
+      ],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Director-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Director, Technical Program Management",
+      "company": "Submittable",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171290-director-technical-program-management",
+      "source": "Jobicy",
+      "description": "At Submittable, we are transforming how organizations create social impact. Our platform empowers thousands of mission-driven organizations, from nonprofits to government entities, to make a difference in their communities and beyond. In 2024, our innovative software helped organizations worldwide run 30,000 programs, welcomed 1.2 million applicants, and facilitated the distribution of more than $10 billion&hellip;",
+      "tags": [
+        "project & program management"
+      ],
+      "verdict": "blocked",
+      "fit": 0,
+      "reasons": [
+        "Director-level — usually 5–10+ yrs, you have ~4"
+      ]
+    },
+    {
+      "title": "Director, DevOps",
+      "company": "Inizio Evoke",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/171090-director-devops",
+      "source": "Jobicy",
+      "description": "In the journey of your life, your career should make a difference. At Inizio Evoke, we come together—to do the best work, in the best possible place. We're all in. Because it's everyone's role to make health more human™. About the Role We're looking for a DevOps engineer who takes genuine pride in keeping production&hellip;",
+      "tags": [
+        "devops & infrastructure"
       ],
       "verdict": "blocked",
       "fit": 0,
