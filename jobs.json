@@ -1,11 +1,11 @@
 {
-  "generated": "2027-01-01 14:06 UTC",
-  "count": 219,
+  "generated": "2027-01-02 12:45 UTC",
+  "count": 211,
   "summary": {
-    "scanned": 219,
-    "eligible": 71,
-    "review": 110,
-    "blocked": 38
+    "scanned": 211,
+    "eligible": 68,
+    "review": 108,
+    "blocked": 35
   },
   "jobs": [
     {
@@ -290,21 +290,6 @@
       ]
     },
     {
-      "title": "Senior Engineering Manager, Site Reliability",
-      "company": "Upstart",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-site-reliability?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using mo",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 60,
-      "reasons": [
-        "remote — anywhere / global",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
       "title": "Senior Platform Engineer (Rails & Database)",
       "company": "Fleetio",
       "location": "USA",
@@ -318,21 +303,6 @@
       "fit": 60,
       "reasons": [
         "remote — anywhere / global",
-        "senior title — a stretch at ~4 yrs, but go for it"
-      ]
-    },
-    {
-      "title": "EMEA Partner & Alliances Lead",
-      "company": "LaunchDarkly",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-emea-partner-alliances-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Remote - EMEA About the Job: We're looking for an experienced partner leader to own and build LaunchDarkly's partner and alliances business across Europe, the Middle East, and Africa. Based in or near London, you'll develop and execute the regional strategy that turns our partner ecosystem into a meaningful driver of revenue and market expansion. Our priorities are clear: system integrators and global SIs first, then hyperscalers (starting with AWS), with technology partners added where they accelerate customer outcomes. This role starts as a senior individual contributor. As the",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 58,
-      "reasons": [
-        "explicitly open to Africa/Nigeria",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -768,34 +738,6 @@
       ]
     },
     {
-      "title": "AI Security Engineer",
-      "company": "Veracode",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: Burlington, MA OR US Remote Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market? Look no further than Veracode!&nbsp; Veracode is a global leader in Application Risk Management for the AI era. Powered by trillions of lines of code scans and a proprietary AI-generated remediation engine, the Veracode platform is trusted by organizations worldwide to build and maintain secure software from code creation to cloud deployment. Learn more at www.veracode.com , on the Veracode blog , and on LinkedIn and Twitter .&nbsp",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
-      "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
-      "company": "Smartsheet",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: -REMOTE, BULGARIA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day. As a global leader in Collaborative Work Management and with a market cap of $10bn we've experienced incredible g",
-      "tags": [],
-      "verdict": "eligible",
-      "fit": 50,
-      "reasons": [
-        "remote — anywhere / global"
-      ]
-    },
-    {
       "title": "Senior Sales Engineer - SoCal",
       "company": "Datadog",
       "location": "Anywhere in the World",
@@ -807,6 +749,23 @@
       "fit": 48,
       "reasons": [
         "remote — anywhere / global",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "EMEA Partner & Alliances Lead",
+      "company": "LaunchDarkly",
+      "location": "EMEA",
+      "url": "https://jobicy.com/jobs/174469-emea-partner-alliances-lead-2",
+      "source": "Jobicy",
+      "description": "About the Job: We're looking for an experienced partner leader to own and build LaunchDarkly's partner and alliances business across Europe, the Middle East, and Africa. Based in or near London, you'll develop and execute the regional strategy that turns our partner ecosystem into a meaningful driver of revenue and market expansion. Our priorities are&hellip;",
+      "tags": [
+        "business development"
+      ],
+      "verdict": "eligible",
+      "fit": 46,
+      "reasons": [
+        "explicitly open to Africa/Nigeria",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -1120,13 +1079,15 @@
       ]
     },
     {
-      "title": "Senior Enterprise Security Engineer",
-      "company": "Upstart",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/upstart-senior-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using mo",
-      "tags": [],
+      "title": "Regulated Verticals Senior Strategic Account Executive",
+      "company": "Twilio",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174591-regulated-verticals-senior-strategic-account-executive",
+      "source": "Jobicy",
+      "description": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of connection and global inclusion means that no&hellip;",
+      "tags": [
+        "sales"
+      ],
       "verdict": "eligible",
       "fit": 44,
       "reasons": [
@@ -1193,6 +1154,22 @@
       "fit": 56,
       "reasons": [
         "Europe-tagged — verify it's open to Africa first"
+      ]
+    },
+    {
+      "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+      "company": "NVIDIA",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+      "source": "RemoteOK",
+      "description": "NVIDIAâs Enterprise Products Group (EPG) is looking for a Cybersecurity AI Product Software Engineer to turn advances in AI into valuable new cybersecurity products, research, and field initiatives. You will combine hands-on software engineering, deep cybersecurity expertise, and product judgment to identify important security problems, build new approaches, kickstart new efforts, and discover which ideas deserve further investment. You will help create an innovation hub for AI-powered cybersecurity, incubating ideas jointly with partners in industry, academia, government, and open-source co",
+      "tags": [
+        "devops"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -1340,22 +1317,6 @@
       ]
     },
     {
-      "title": "VP, AI Safety",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
-      "source": "RemoteOK",
-      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a ",
-      "tags": [
-        "devops"
-      ],
-      "verdict": "review",
-      "fit": 52,
-      "reasons": [
-        "Us only-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
       "title": "Engineering Manager – EDA Infrastructure",
       "company": "NVIDIA",
       "location": "USA Only",
@@ -1454,6 +1415,22 @@
       ]
     },
     {
+      "title": "Software Engineer in Hardware Infrastructure",
+      "company": "Nebius",
+      "location": "Europe",
+      "url": "https://jobicy.com/jobs/174525-software-engineer-in-hardware-infrastructure",
+      "source": "Jobicy",
+      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+      "tags": [
+        "software engineering"
+      ],
+      "verdict": "review",
+      "fit": 52,
+      "reasons": [
+        "Europe-tagged — verify it's open to Africa first"
+      ]
+    },
+    {
       "title": "Forward Deployed Engineer - DevOps/SRE",
       "company": "Harness",
       "location": "USA",
@@ -1483,42 +1460,6 @@
       "fit": 52,
       "reasons": [
         "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Software Engineer",
-      "company": "Quest Analytics",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172504-software-engineer-23",
-      "source": "Jobicy",
-      "description": "At Quest Analytics®, we build technology that helps health plans navigate some of the most complex challenges in healthcare. We’re searching for a Software Engineer to help us build and scale our platform. You’ll own the features you build, from first requirements conversation through deployment, working alongside product managers, designers, architects, and DevOps engineers. Your&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 52,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Software Engineer, Platform Engineering",
-      "company": "micro1",
-      "location": "United States",
-      "url": "https://himalayas.app/companies/micro1/jobs/software-engineer-platform-engineering?utm_source=api",
-      "source": "Himalayas",
-      "description": "Job Title: Software Engineer, Platform Engineering Job Type: Full-time Location: Remote The Role We're looking for a Full-Stack Engineer who enjoys building things from scratch, taking ownership, and moving fast. Ideally, you've been part of a small engineering team at a fast-growing startup, helping build and scale products as the company evolved through different stages of growth. You'll work on the internal tools, services, and workflows that power our operations, products, and AI-driven infrastructure. What You'll Own Build and scale full-stack applications using React, Node.js, and TypeSc",
-      "tags": [
-        "software-platform-engineer",
-        "platform-engineer",
-        "developer-platform-engineer",
-        "platform-services-engineer",
-        "software-engineer"
-      ],
-      "verdict": "review",
-      "fit": 52,
-      "reasons": [
-        "United states-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
       ]
     },
     {
@@ -1806,6 +1747,40 @@
       "fit": 46,
       "reasons": [
         "Europe-tagged — verify it's open to Africa first",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Sr. DevOps Engineer",
+      "company": "Cyware",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174412-sr-devops-engineer-2",
+      "source": "Jobicy",
+      "description": "Job Title: Senior DevOps Engineer Location: USA (Remote or Regional Office) Reports To: VP of DevOps About Cyware Cyware delivers an innovative approach to cybersecurity that unifies threat intelligence, automation, threat response, and vulnerability management with data insights gleaned from assets, users, malware, attackers, and vulnerabilities. Cyware’s Cyber Fusion platform integrates SOAR and TIP technology,&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Cloud Engineer",
+      "company": "GridUnity",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174344-senior-cloud-engineer",
+      "source": "Jobicy",
+      "description": "WHO WE ARE GridUnity is the industry leader in interconnection life cycle management, delivering cutting-edge software solutions that eliminate bottlenecks in the interconnection process and accelerate the transition to a more affordable, sustainable, and resilient energy future. Our Mission We unite all grid interconnection stakeholders on a single platform that converts centralized data into actionable&hellip;",
+      "tags": [
+        "devops & infrastructure"
+      ],
+      "verdict": "review",
+      "fit": 46,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
         "senior title — a stretch at ~4 yrs, but go for it"
       ]
     },
@@ -2521,70 +2496,6 @@
       ]
     },
     {
-      "title": "Python Backend Developer",
-      "company": "Oowlish Technology",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/172896-python-backend-developer",
-      "source": "Jobicy",
-      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Brazil-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Techical Support",
-      "company": "Binance",
-      "location": "Hong Kong",
-      "url": "https://jobicy.com/jobs/172831-techical-support",
-      "source": "Jobicy",
-      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance&hellip;",
-      "tags": [
-        "technical support"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "location unconfirmed — verify it's open to Africa"
-      ]
-    },
-    {
-      "title": "Forward Deployed Software Engineer",
-      "company": "webAI",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172517-forward-deployed-software-engineer",
-      "source": "Jobicy",
-      "description": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data centers are optional. Where valuable data and intellectual property remain&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
-      "title": "Partner Development Manager",
-      "company": "Finout",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172489-partner-development-manager-4",
-      "source": "Jobicy",
-      "description": "Cloud is now one of the biggest business expenses and one of the hardest to manage.At Finout, we’re not just shedding light on spend—we’re giving companies the power to make smarter, faster, and more strategic decisions about the cloud.We’re trusted by brands like The New York Times, Wiz, Elastic, SiriusXM, and Lyft, and backed by&hellip;",
-      "tags": [
-        "business development"
-      ],
-      "verdict": "review",
-      "fit": 36,
-      "reasons": [
-        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying"
-      ]
-    },
-    {
       "title": "[CONTRACT] Finance Systems Specialist/Lead (Pigment)",
       "company": "Docker",
       "location": "USA Only",
@@ -2759,6 +2670,23 @@
       "source": "WeWorkRemotely",
       "description": "Headquarters: Remote, United States At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS platform simplifies contractor onboarding, credentialing, and compliance while providing powerful analytics and insights. Beyond software, we offer expert support, training, and consulting so our clients can operate with confidence. Together, we’re making workplaces safer every day. Veriforce is seeking a Senior Data Scientist to own the delivery of high-impact ",
       "tags": [],
+      "verdict": "review",
+      "fit": 30,
+      "reasons": [
+        "Usa-tagged — some US/EU firms still hire globally; check for a work-auth clause before applying",
+        "senior title — a stretch at ~4 yrs, but go for it"
+      ]
+    },
+    {
+      "title": "Senior Solutions Engineer",
+      "company": "Kong Inc.",
+      "location": "USA",
+      "url": "https://jobicy.com/jobs/174382-senior-solutions-engineer-3",
+      "source": "Jobicy",
+      "description": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on meaningful challenges, do&hellip;",
+      "tags": [
+        "sales"
+      ],
       "verdict": "review",
       "fit": 30,
       "reasons": [
@@ -2996,22 +2924,6 @@
       "fit": 0,
       "reasons": [
         "Director-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Principal Software Engineer Cloud Networking",
-      "company": "Vultr",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
-      "source": "RemoteOK",
-      "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the worldâs largest ",
-      "tags": [
-        "programming"
-      ],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Principal-level — usually 5–10+ yrs, you have ~4"
       ]
     },
     {
@@ -3309,20 +3221,6 @@
       ]
     },
     {
-      "title": "Principal Value Advisor",
-      "company": "Ping Identity",
-      "location": "Anywhere in the World",
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-principal-value-advisor?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "source": "WeWorkRemotely",
-      "description": "Headquarters: USA - Remote About Ping Identity:&nbsp; At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People don't come here to join a culture that's built on digital freedom. They come to cultivate it.&nbsp; Our intelligent, cloud identity platform lets people shop, work, bank, and interact wherever and however they want. Without friction. Without fear.&nbsp; While protecting digital identities is a",
-      "tags": [],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Principal-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
       "title": "Head of Procurement",
       "company": "LaunchDarkly",
       "location": "USA",
@@ -3464,22 +3362,6 @@
       "fit": 0,
       "reasons": [
         "Director-level — usually 5–10+ yrs, you have ~4"
-      ]
-    },
-    {
-      "title": "Vice President of Engineering | US",
-      "company": "Neuron7.ai",
-      "location": "USA",
-      "url": "https://jobicy.com/jobs/172888-vice-president-of-engineering-us",
-      "source": "Jobicy",
-      "description": "Vice President of Engineering Company: Neuron7.ai Location: US -Remote About Neuron7.ai Neuron7.ai is a leading Service Resolution Intelligence platform leveraging AI and GenAI to transform enterprise service operations. We help global enterprises improve resolution speed, reduce operational costs, and enhance customer experience through intelligent automation and AI-driven insights. Role Overview We are looking for a&hellip;",
-      "tags": [
-        "software engineering"
-      ],
-      "verdict": "blocked",
-      "fit": 0,
-      "reasons": [
-        "Vice president-level — usually 5–10+ yrs, you have ~4"
       ]
     }
   ]
